@@ -32,7 +32,7 @@ jobs:
       - name: Preparar portfolio
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./martin-portfolio
+          path: .
 
       - name: Publicar portfolio
         id: deployment
