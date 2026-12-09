@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PINTARREST Football: galería de futbolistas históricos y actuales.">
+    <title>PINTARREST - Football</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>PINTARREST</h1>
+    <nav><span class="activo">Inicio</span></nav>
+    <input type="text" id="buscador" placeholder="⌕  Buscar jugadores..." aria-label="Buscar futbolistas">
+    <div class="perfil" aria-label="Fútbol">⚽</div>
+</header>
+
+<section class="categorias" aria-label="Filtrar por selección">
+    <button class="seleccionada" onclick="filtrar('todo', this)">Todo</button>
+    <button onclick="filtrar('argentina', this)">Argentina</button>
+    <button onclick="filtrar('brasil', this)">Brasil</button>
+    <button onclick="filtrar('portugal', this)">Portugal</button>
+    <button onclick="filtrar('francia', this)">Francia</button>
+    <button onclick="filtrar('noruega', this)">Noruega</button>
+    <button onclick="filtrar('uruguay', this)">Uruguay</button>
+    <button onclick="filtrar('croacia', this)">Croacia</button>
+    <button onclick="filtrar('egipto', this)">Egipto</button>
+    <button onclick="filtrar('espana', this)">España</button>
+    <button onclick="filtrar('inglaterra', this)">Inglaterra</button>
+    <button onclick="filtrar('belgica', this)">Bélgica</button>
+    <button onclick="filtrar('paises-bajos', this)">Países Bajos</button>
+    <button onclick="filtrar('polonia', this)">Polonia</button>
+    <button onclick="filtrar('alemania', this)">Alemania</button>
+    <button onclick="filtrar('italia', this)">Italia</button>
+    <button onclick="filtrar('suecia', this)">Suecia</button>
+    <button onclick="filtrar('corea-del-sur', this)">Corea del Sur</button>
+    <button onclick="filtrar('senegal', this)">Senegal</button>
+    <button onclick="filtrar('costa-de-marfil', this)">Costa de Marfil</button>
+    <button onclick="filtrar('camerun', this)">Camerún</button>
+    <button onclick="filtrar('colombia', this)">Colombia</button>
+    <button onclick="filtrar('chile', this)">Chile</button>
+    <button onclick="filtrar('australia', this)">Australia</button>
+</section>
+<p class="contador-jugadores" id="contador-jugadores" aria-live="polite">66 futbolistas en la galería</p>
+
+<main class="PINTARREST" aria-label="Galería de futbolistas">
+    <!-- JUGADORES ORIGINALES -->
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Lionel Messi">
+        <img id="img1" src="imagenes/1.webp" alt="Lionel Messi" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Lionel Messi" onclick="descargarImagen(document.getElementById('img1'))">⬇</button>
+        <div class="info"><h3>Lionel Messi</h3><p>ARGENTINA • CAMPEÓN DEL MUNDO 2022</p></div>
+    </article>
+    <article class="futbolitos" data-categoria="portugal" data-titulo="Cristiano Ronaldo">
+        <img id="img2" src="imagenes/2.jfif" alt="Cristiano Ronaldo" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Cristiano Ronaldo" onclick="descargarImagen(document.getElementById('img2'))">⬇</button>
+        <div class="info"><h3>Cristiano Ronaldo</h3><p>PORTUGAL • GOLEADOR LEGENDARIO</p></div>
+    </article>
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Neymar Jr">
+        <img id="img3" src="imagenes/3.jfif" alt="Neymar Jr." onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Neymar Jr." onclick="descargarImagen(document.getElementById('img3'))">⬇</button>
+        <div class="info"><h3>Neymar Jr.</h3><p>BRASIL • TALENTO Y CREATIVIDAD</p></div>
+    </article>
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Pele">
+        <img id="img4" src="imagenes/4.jfif" alt="Pelé" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Pelé" onclick="descargarImagen(document.getElementById('img4'))">⬇</button>
+        <div class="info"><h3>Pelé</h3><p>BRASIL • TRES VECES CAMPEÓN MUNDIAL</p></div>
+    </article>
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Diego Maradona">
+        <img id="img5" src="imagenes/5.jfif" alt="Diego Maradona" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Diego Maradona" onclick="descargarImagen(document.getElementById('img5'))">⬇</button>
+        <div class="info"><h3>Diego Maradona</h3><p>ARGENTINA • CAMPEÓN DEL MUNDO 1986</p></div>
+    </article>
+    <article class="futbolitos" data-categoria="francia" data-titulo="Zinedine Zidane">
+        <img id="img6" src="imagenes/6.jfif" alt="Zinedine Zidane" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Zinedine Zidane" onclick="descargarImagen(document.getElementById('img6'))">⬇</button>
+        <div class="info"><h3>Zinedine Zidane</h3><p>FRANCIA • CAMPEÓN DEL MUNDO 1998</p></div>
+    </article>
+
+    <!-- NUEVOS FUTBOLISTAS -->
+    <article class="futbolitos" data-categoria="francia" data-titulo="Kylian Mbappé">
+        <img id="img7" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kylian_Mbappe_-_France_v_Norway_-_26_June_2026.jpg/960px-Kylian_Mbappe_-_France_v_Norway_-_26_June_2026.jpg" alt="Kylian Mbappé con la selección de Francia" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Kylian Mbappé" onclick="descargarImagen(document.getElementById('img7'))">⬇</button>
+        <div class="info">
+            <h3>Kylian Mbappé</h3>
+            <p>FRANCIA • VELOCIDAD Y DEFINICIÓN</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="noruega" data-titulo="Erling Haaland">
+        <img id="img8" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/960px-Erling_Braut_Haaland_Norway.jpg" alt="Erling Haaland con la camiseta de Noruega" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Erling Haaland" onclick="descargarImagen(document.getElementById('img8'))">⬇</button>
+        <div class="info">
+            <h3>Erling Haaland</h3>
+            <p>NORUEGA • POTENCIA GOLEADORA</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Ronaldinho">
+        <img id="img9" class="recorte" src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Ronaldinho_Ga%C3%BAcho.jpg" alt="Ronaldinho celebrando con Flamengo" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Ronaldinho" onclick="descargarImagen(document.getElementById('img9'))">⬇</button>
+        <div class="info">
+            <h3>Ronaldinho</h3>
+            <p>BRASIL • MAGIA Y ALEGRÍA</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="uruguay" data-titulo="Luis Suárez">
+        <img id="img10" class="recorte" src="https://upload.wikimedia.org/wikipedia/commons/6/62/Luis_Su%C3%A1rez_Uruguay.jpg" alt="Luis Suárez con la camiseta de Uruguay" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Luis Suárez" onclick="descargarImagen(document.getElementById('img10'))">⬇</button>
+        <div class="info">
+            <h3>Luis Suárez</h3>
+            <p>URUGUAY • INSTINTO DE GOLEADOR</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Ángel Di María">
+        <img id="img11" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Angel_di_Maria-Portugal_vs._Argentina.jpg/960px-Angel_di_Maria-Portugal_vs._Argentina.jpg" alt="Ángel Di María con la selección argentina" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Ángel Di María" onclick="descargarImagen(document.getElementById('img11'))">⬇</button>
+        <div class="info">
+            <h3>Ángel Di María</h3>
+            <p>ARGENTINA • CAMPEÓN DEL MUNDO 2022</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Julián Álvarez">
+        <img id="img12" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Julian_Alvarez_Argentina_v_Spain_19_July_2026-105.jpg/960px-Julian_Alvarez_Argentina_v_Spain_19_July_2026-105.jpg" alt="Julián Álvarez con la camiseta argentina" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Julián Álvarez" onclick="descargarImagen(document.getElementById('img12'))">⬇</button>
+        <div class="info">
+            <h3>Julián Álvarez</h3>
+            <p>ARGENTINA • CAMPEÓN DEL MUNDO 2022</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Vinícius Júnior">
+        <img id="img13" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg/960px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207.jpg" alt="Vinícius Júnior con la selección de Brasil" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Vinícius Júnior" onclick="descargarImagen(document.getElementById('img13'))">⬇</button>
+        <div class="info">
+            <h3>Vinícius Júnior</h3>
+            <p>BRASIL • REGATE Y DESEQUILIBRIO</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="egipto" data-titulo="Mohamed Salah">
+        <img id="img14" class="recorte foco-izquierda" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-191.jpg/960px-Mohamed_Salah_Argentina_v_Egypt_7_July_2026-191.jpg" alt="Mohamed Salah jugando para Egipto" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Mohamed Salah" onclick="descargarImagen(document.getElementById('img14'))">⬇</button>
+        <div class="info">
+            <h3>Mohamed Salah</h3>
+            <p>EGIPTO • EL REY DE EGIPTO</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="croacia" data-titulo="Luka Modrić">
+        <img id="img15" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Luka_Modric_Croatia_v_Portugal_2_July_2026-121.jpg/960px-Luka_Modric_Croatia_v_Portugal_2_July_2026-121.jpg" alt="Luka Modrić con la selección de Croacia" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Luka Modrić" onclick="descargarImagen(document.getElementById('img15'))">⬇</button>
+        <div class="info">
+            <h3>Luka Modrić</h3>
+            <p>CROACIA • CLASE Y VISIÓN</p>
+        </div>
+    </article>
+
+    <article class="futbolitos" data-categoria="espana" data-titulo="Andrés Iniesta">
+        <img id="img16" class="recorte" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034.jpg/960px-Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034.jpg" alt="Andrés Iniesta sosteniendo la Copa del Mundo" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='imagenes/fallback-football.svg';" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Andrés Iniesta" onclick="descargarImagen(document.getElementById('img16'))">⬇</button>
+        <div class="info">
+            <h3>Andrés Iniesta</h3>
+            <p>ESPAÑA • CAMPEÓN DEL MUNDO 2010</p>
+        </div>
+    </article>
+
+
+    <!-- 50 NUEVOS FUTBOLISTAS: miniaturas obtenidas desde Wikipedia -->
+    <article class="futbolitos" data-categoria="francia" data-titulo="Karim Benzema">
+        <img id="img17" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Karim Benzema" alt="Karim Benzema (France)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Karim Benzema" onclick="descargarImagen(document.getElementById('img17'))">⬇</button>
+        <div class="info"><h3>Karim Benzema</h3><p>FRANCIA • BALÓN DE ORO 2022</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Karim_Benzema" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="francia" data-titulo="Antoine Griezmann">
+        <img id="img18" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Antoine Griezmann" alt="Antoine Griezmann (France)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Antoine Griezmann" onclick="descargarImagen(document.getElementById('img18'))">⬇</button>
+        <div class="info"><h3>Antoine Griezmann</h3><p>FRANCIA • CAMPEÓN DEL MUNDO 2018</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Antoine_Griezmann" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="francia" data-titulo="Thierry Henry">
+        <img id="img19" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Thierry Henry" alt="Thierry Henry (France)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Thierry Henry" onclick="descargarImagen(document.getElementById('img19'))">⬇</button>
+        <div class="info"><h3>Thierry Henry</h3><p>FRANCIA • LEYENDA DEL ARSENAL</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Thierry_Henry" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="francia" data-titulo="Olivier Giroud">
+        <img id="img20" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Olivier Giroud" alt="Olivier Giroud (France)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Olivier Giroud" onclick="descargarImagen(document.getElementById('img20'))">⬇</button>
+        <div class="info"><h3>Olivier Giroud</h3><p>FRANCIA • MÁXIMO GOLEADOR HISTÓRICO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Olivier_Giroud" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="inglaterra" data-titulo="Jude Bellingham">
+        <img id="img21" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Jude Bellingham" alt="Jude Bellingham (England)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Jude Bellingham" onclick="descargarImagen(document.getElementById('img21'))">⬇</button>
+        <div class="info"><h3>Jude Bellingham</h3><p>INGLATERRA • TALENTO Y LLEGADA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Jude_Bellingham" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="inglaterra" data-titulo="Harry Kane">
+        <img id="img22" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Harry Kane" alt="Harry Kane (England)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Harry Kane" onclick="descargarImagen(document.getElementById('img22'))">⬇</button>
+        <div class="info"><h3>Harry Kane</h3><p>INGLATERRA • GOLEADOR DE ÉLITE</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Harry_Kane" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="inglaterra" data-titulo="Wayne Rooney">
+        <img id="img23" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Wayne Rooney" alt="Wayne Rooney (England)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Wayne Rooney" onclick="descargarImagen(document.getElementById('img23'))">⬇</button>
+        <div class="info"><h3>Wayne Rooney</h3><p>INGLATERRA • LEYENDA DEL MANCHESTER UNITED</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Wayne_Rooney" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="inglaterra" data-titulo="David Beckham">
+        <img id="img24" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="David Beckham" alt="David Beckham (England)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de David Beckham" onclick="descargarImagen(document.getElementById('img24'))">⬇</button>
+        <div class="info"><h3>David Beckham</h3><p>INGLATERRA • PRECISIÓN Y PEGADA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/David_Beckham" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="inglaterra" data-titulo="Bukayo Saka">
+        <img id="img25" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Bukayo Saka" alt="Bukayo Saka (England)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Bukayo Saka" onclick="descargarImagen(document.getElementById('img25'))">⬇</button>
+        <div class="info"><h3>Bukayo Saka</h3><p>INGLATERRA • VELOCIDAD Y DESEQUILIBRIO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Bukayo_Saka" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="inglaterra" data-titulo="Phil Foden">
+        <img id="img26" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Phil Foden" alt="Phil Foden (England)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Phil Foden" onclick="descargarImagen(document.getElementById('img26'))">⬇</button>
+        <div class="info"><h3>Phil Foden</h3><p>INGLATERRA • TÉCNICA Y VISIÓN</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Phil_Foden" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="belgica" data-titulo="Kevin De Bruyne">
+        <img id="img27" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Kevin De Bruyne" alt="Kevin De Bruyne (Belgium)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Kevin De Bruyne" onclick="descargarImagen(document.getElementById('img27'))">⬇</button>
+        <div class="info"><h3>Kevin De Bruyne</h3><p>BÉLGICA • VISIÓN DE JUEGO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Kevin_De_Bruyne" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="belgica" data-titulo="Eden Hazard">
+        <img id="img28" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Eden Hazard" alt="Eden Hazard (Belgium)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Eden Hazard" onclick="descargarImagen(document.getElementById('img28'))">⬇</button>
+        <div class="info"><h3>Eden Hazard</h3><p>BÉLGICA • REGATE Y CREATIVIDAD</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Eden_Hazard" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="belgica" data-titulo="Romelu Lukaku">
+        <img id="img29" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Romelu Lukaku" alt="Romelu Lukaku (Belgium)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Romelu Lukaku" onclick="descargarImagen(document.getElementById('img29'))">⬇</button>
+        <div class="info"><h3>Romelu Lukaku</h3><p>BÉLGICA • POTENCIA GOLEADORA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Romelu_Lukaku" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="paises-bajos" data-titulo="Virgil van Dijk">
+        <img id="img30" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Virgil van Dijk" alt="Virgil van Dijk (Netherlands)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Virgil van Dijk" onclick="descargarImagen(document.getElementById('img30'))">⬇</button>
+        <div class="info"><h3>Virgil van Dijk</h3><p>PAÍSES BAJOS • LIDERAZGO DEFENSIVO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Virgil_van_Dijk" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="paises-bajos" data-titulo="Arjen Robben">
+        <img id="img31" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Arjen Robben" alt="Arjen Robben (Netherlands)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Arjen Robben" onclick="descargarImagen(document.getElementById('img31'))">⬇</button>
+        <div class="info"><h3>Arjen Robben</h3><p>PAÍSES BAJOS • ZURDA LEGENDARIA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Arjen_Robben" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="paises-bajos" data-titulo="Robin van Persie">
+        <img id="img32" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Robin van Persie" alt="Robin van Persie (Netherlands)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Robin van Persie" onclick="descargarImagen(document.getElementById('img32'))">⬇</button>
+        <div class="info"><h3>Robin van Persie</h3><p>PAÍSES BAJOS • DEFINICIÓN EXQUISITA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Robin_van_Persie" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="polonia" data-titulo="Robert Lewandowski">
+        <img id="img33" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Robert Lewandowski" alt="Robert Lewandowski (Poland)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Robert Lewandowski" onclick="descargarImagen(document.getElementById('img33'))">⬇</button>
+        <div class="info"><h3>Robert Lewandowski</h3><p>POLONIA • GOLEADOR LETAL</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Robert_Lewandowski" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="alemania" data-titulo="Manuel Neuer">
+        <img id="img34" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Manuel Neuer" alt="Manuel Neuer (Germany)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Manuel Neuer" onclick="descargarImagen(document.getElementById('img34'))">⬇</button>
+        <div class="info"><h3>Manuel Neuer</h3><p>ALEMANIA • REFERENTE BAJO LOS TRES PALOS</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Manuel_Neuer" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="alemania" data-titulo="Toni Kroos">
+        <img id="img35" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Toni Kroos" alt="Toni Kroos (Germany)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Toni Kroos" onclick="descargarImagen(document.getElementById('img35'))">⬇</button>
+        <div class="info"><h3>Toni Kroos</h3><p>ALEMANIA • PRECISIÓN Y CONTROL</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Toni_Kroos" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="alemania" data-titulo="Thomas Müller">
+        <img id="img36" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Thomas Müller" alt="Thomas Müller (Germany)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Thomas Müller" onclick="descargarImagen(document.getElementById('img36'))">⬇</button>
+        <div class="info"><h3>Thomas Müller</h3><p>ALEMANIA • INTELIGENCIA TÁCTICA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Thomas_Müller" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="italia" data-titulo="Gianluigi Buffon">
+        <img id="img37" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Gianluigi Buffon" alt="Gianluigi Buffon (Italy)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Gianluigi Buffon" onclick="descargarImagen(document.getElementById('img37'))">⬇</button>
+        <div class="info"><h3>Gianluigi Buffon</h3><p>ITALIA • LEYENDA DEL ARCO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Gianluigi_Buffon" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="italia" data-titulo="Andrea Pirlo">
+        <img id="img38" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Andrea Pirlo" alt="Andrea Pirlo (Italy)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Andrea Pirlo" onclick="descargarImagen(document.getElementById('img38'))">⬇</button>
+        <div class="info"><h3>Andrea Pirlo</h3><p>ITALIA • ELEGANCIA EN EL MEDIOCAMPO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Andrea_Pirlo" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="italia" data-titulo="Paolo Maldini">
+        <img id="img39" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Paolo Maldini" alt="Paolo Maldini (Italy)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Paolo Maldini" onclick="descargarImagen(document.getElementById('img39'))">⬇</button>
+        <div class="info"><h3>Paolo Maldini</h3><p>ITALIA • ÍCONO DE LA DEFENSA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Paolo_Maldini" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="suecia" data-titulo="Zlatan Ibrahimović">
+        <img id="img40" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Zlatan Ibrahimović" alt="Zlatan Ibrahimović (Sweden)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Zlatan Ibrahimović" onclick="descargarImagen(document.getElementById('img40'))">⬇</button>
+        <div class="info"><h3>Zlatan Ibrahimović</h3><p>SUECIA • PERSONALIDAD Y GOLES</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Zlatan_Ibrahimović" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="corea-del-sur" data-titulo="Son Heung-min">
+        <img id="img41" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Son Heung-min" alt="Son Heung-min (South Korea)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Son Heung-min" onclick="descargarImagen(document.getElementById('img41'))">⬇</button>
+        <div class="info"><h3>Son Heung-min</h3><p>COREA DEL SUR • VELOCIDAD Y DEFINICIÓN</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Son_Heung-min" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="senegal" data-titulo="Sadio Mané">
+        <img id="img42" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Sadio Mané" alt="Sadio Mané (Senegal)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Sadio Mané" onclick="descargarImagen(document.getElementById('img42'))">⬇</button>
+        <div class="info"><h3>Sadio Mané</h3><p>SENEGAL • VELOCIDAD Y POTENCIA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Sadio_Mané" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="costa-de-marfil" data-titulo="Didier Drogba">
+        <img id="img43" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Didier Drogba" alt="Didier Drogba (Ivory Coast)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Didier Drogba" onclick="descargarImagen(document.getElementById('img43'))">⬇</button>
+        <div class="info"><h3>Didier Drogba</h3><p>COSTA DE MARFIL • LEYENDA AFRICANA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Didier_Drogba" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="camerun" data-titulo="Samuel Eto&#x27;o">
+        <img id="img44" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Samuel Eto&#x27;o" alt="Samuel Eto&#x27;o (Cameroon)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Samuel Eto&#x27;o" onclick="descargarImagen(document.getElementById('img44'))">⬇</button>
+        <div class="info"><h3>Samuel Eto&#x27;o</h3><p>CAMERÚN • GOLEADOR HISTÓRICO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Samuel_Eto&#x27;o" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="costa-de-marfil" data-titulo="Yaya Touré">
+        <img id="img45" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Yaya Touré" alt="Yaya Touré (Ivory Coast)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Yaya Touré" onclick="descargarImagen(document.getElementById('img45'))">⬇</button>
+        <div class="info"><h3>Yaya Touré</h3><p>COSTA DE MARFIL • FUERZA Y TÉCNICA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Yaya_Touré" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="colombia" data-titulo="James Rodríguez">
+        <img id="img46" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="James Rodríguez" alt="James Rodríguez (Colombia)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de James Rodríguez" onclick="descargarImagen(document.getElementById('img46'))">⬇</button>
+        <div class="info"><h3>James Rodríguez</h3><p>COLOMBIA • TALENTO Y PEGADA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/James_Rodríguez" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="colombia" data-titulo="Radamel Falcao">
+        <img id="img47" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Radamel Falcao" alt="Radamel Falcao (Colombia)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Radamel Falcao" onclick="descargarImagen(document.getElementById('img47'))">⬇</button>
+        <div class="info"><h3>Radamel Falcao</h3><p>COLOMBIA • EL TIGRE GOLEADOR</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Radamel_Falcao" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="colombia" data-titulo="Luis Díaz">
+        <img id="img48" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Luis Díaz" alt="Luis Díaz (Colombia)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Luis Díaz" onclick="descargarImagen(document.getElementById('img48'))">⬇</button>
+        <div class="info"><h3>Luis Díaz</h3><p>COLOMBIA • REGATE Y EXPLOSIÓN</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Luis_Díaz" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="chile" data-titulo="Alexis Sánchez">
+        <img id="img49" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Alexis Sánchez" alt="Alexis Sánchez (Chile)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Alexis Sánchez" onclick="descargarImagen(document.getElementById('img49'))">⬇</button>
+        <div class="info"><h3>Alexis Sánchez</h3><p>CHILE • GARRA Y CREATIVIDAD</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Alexis_Sánchez" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="chile" data-titulo="Arturo Vidal">
+        <img id="img50" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Arturo Vidal" alt="Arturo Vidal (Chile)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Arturo Vidal" onclick="descargarImagen(document.getElementById('img50'))">⬇</button>
+        <div class="info"><h3>Arturo Vidal</h3><p>CHILE • INTENSIDAD Y CARÁCTER</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Arturo_Vidal" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="uruguay" data-titulo="Edinson Cavani">
+        <img id="img51" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Edinson Cavani" alt="Edinson Cavani (Uruguay)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Edinson Cavani" onclick="descargarImagen(document.getElementById('img51'))">⬇</button>
+        <div class="info"><h3>Edinson Cavani</h3><p>URUGUAY • INSTINTO GOLEADOR</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Edinson_Cavani" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="uruguay" data-titulo="Diego Forlán">
+        <img id="img52" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Diego Forlán" alt="Diego Forlán (Uruguay)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Diego Forlán" onclick="descargarImagen(document.getElementById('img52'))">⬇</button>
+        <div class="info"><h3>Diego Forlán</h3><p>URUGUAY • BALÓN DE ORO DEL MUNDIAL 2010</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Diego_Forlán" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Enzo Fernández">
+        <img id="img53" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Enzo Fernández" alt="Enzo Fernández (Argentina)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Enzo Fernández" onclick="descargarImagen(document.getElementById('img53'))">⬇</button>
+        <div class="info"><h3>Enzo Fernández</h3><p>ARGENTINA • CAMPEÓN DEL MUNDO 2022</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Enzo_Fernández" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Lautaro Martínez">
+        <img id="img54" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Lautaro Martínez" alt="Lautaro Martínez (Argentina)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Lautaro Martínez" onclick="descargarImagen(document.getElementById('img54'))">⬇</button>
+        <div class="info"><h3>Lautaro Martínez</h3><p>ARGENTINA • GOLEADOR Y CAPITÁN</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Lautaro_Martínez" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Sergio Agüero">
+        <img id="img55" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Sergio Agüero" alt="Sergio Agüero (Argentina)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Sergio Agüero" onclick="descargarImagen(document.getElementById('img55'))">⬇</button>
+        <div class="info"><h3>Sergio Agüero</h3><p>ARGENTINA • LEYENDA DEL GOL</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Sergio_Agüero" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Carlos Tévez">
+        <img id="img56" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Carlos Tévez" alt="Carlos Tévez (Argentina)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Carlos Tévez" onclick="descargarImagen(document.getElementById('img56'))">⬇</button>
+        <div class="info"><h3>Carlos Tévez</h3><p>ARGENTINA • GARRA Y PERSONALIDAD</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Carlos_Tévez" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="argentina" data-titulo="Juan Román Riquelme">
+        <img id="img57" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Juan Román Riquelme" alt="Juan Román Riquelme (Argentina)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Juan Román Riquelme" onclick="descargarImagen(document.getElementById('img57'))">⬇</button>
+        <div class="info"><h3>Juan Román Riquelme</h3><p>ARGENTINA • MAGIA Y VISIÓN</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Juan_Román_Riquelme" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Ronaldo Nazário">
+        <img id="img58" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Ronaldo (Brazilian footballer)" alt="Ronaldo Nazário (Brazil)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Ronaldo Nazário" onclick="descargarImagen(document.getElementById('img58'))">⬇</button>
+        <div class="info"><h3>Ronaldo Nazário</h3><p>BRASIL • EL FENÓMENO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Kaká">
+        <img id="img59" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Kaká" alt="Kaká (Brazil)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Kaká" onclick="descargarImagen(document.getElementById('img59'))">⬇</button>
+        <div class="info"><h3>Kaká</h3><p>BRASIL • BALÓN DE ORO 2007</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Kaká" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Roberto Carlos">
+        <img id="img60" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Roberto Carlos (footballer, born 1973)" alt="Roberto Carlos (Brazil)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Roberto Carlos" onclick="descargarImagen(document.getElementById('img60'))">⬇</button>
+        <div class="info"><h3>Roberto Carlos</h3><p>BRASIL • POTENCIA Y PEGADA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Roberto_Carlos_(footballer,_born_1973)" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Romário">
+        <img id="img61" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Romário" alt="Romário (Brazil)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Romário" onclick="descargarImagen(document.getElementById('img61'))">⬇</button>
+        <div class="info"><h3>Romário</h3><p>BRASIL • GOLEADOR DE ÁREA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Romário" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="brasil" data-titulo="Marta">
+        <img id="img62" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Marta (footballer)" alt="Marta (Brazil)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Marta" onclick="descargarImagen(document.getElementById('img62'))">⬇</button>
+        <div class="info"><h3>Marta</h3><p>BRASIL • LEYENDA DEL FÚTBOL FEMENINO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Marta_(footballer)" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="espana" data-titulo="Aitana Bonmatí">
+        <img id="img63" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Aitana Bonmatí" alt="Aitana Bonmatí (Spain)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Aitana Bonmatí" onclick="descargarImagen(document.getElementById('img63'))">⬇</button>
+        <div class="info"><h3>Aitana Bonmatí</h3><p>ESPAÑA • BALÓN DE ORO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Aitana_Bonmatí" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="espana" data-titulo="Alexia Putellas">
+        <img id="img64" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Alexia Putellas" alt="Alexia Putellas (Spain)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Alexia Putellas" onclick="descargarImagen(document.getElementById('img64'))">⬇</button>
+        <div class="info"><h3>Alexia Putellas</h3><p>ESPAÑA • REFERENTE DEL FÚTBOL FEMENINO</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Alexia_Putellas" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="australia" data-titulo="Sam Kerr">
+        <img id="img65" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Sam Kerr" alt="Sam Kerr (Australia)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Sam Kerr" onclick="descargarImagen(document.getElementById('img65'))">⬇</button>
+        <div class="info"><h3>Sam Kerr</h3><p>AUSTRALIA • GOLEADORA INTERNACIONAL</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Sam_Kerr" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+    <article class="futbolitos" data-categoria="noruega" data-titulo="Ada Hegerberg">
+        <img id="img66" class="recorte miniatura-wikipedia" src="imagenes/fallback-football.svg" data-wiki-title="Ada Hegerberg" alt="Ada Hegerberg (Norway)" loading="lazy" onclick="preguntarGuardar(this)">
+        <button class="guardar" title="Descargar imagen" aria-label="Descargar imagen de Ada Hegerberg" onclick="descargarImagen(document.getElementById('img66'))">⬇</button>
+        <div class="info"><h3>Ada Hegerberg</h3><p>NORUEGA • LEYENDA GOLEADORA</p><a class="fuente-jugador" href="https://en.wikipedia.org/wiki/Ada_Hegerberg" target="_blank" rel="noopener">Ver fuente</a></div>
+    </article>
+
+</main>
+
+<div id="visor" onclick="cerrarZoom(event)" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <button class="cerrar-visor" aria-label="Cerrar imagen" onclick="cerrarZoom(event)">×</button>
+    <img id="imagenGrande" src="" alt="Imagen ampliada">
+</div>
+
+<footer>
+    <h2>PINTARREST</h2>
+    <p>FOOTBALL NEVER DIES.</p>
+    <a class="creditos-link" href="creditos.html">Créditos de las fotografías nuevas</a>
+</footer>
+</body>
+</html>
