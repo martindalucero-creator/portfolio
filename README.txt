@@ -50,3 +50,8 @@ REQUISITOS Y NOTAS
 - El Client ID es público. Nunca agregues Client Secret, contraseñas o tokens privados al frontend.
 - El reproductor puede fallar si la app de Spotify no está habilitada para tu cuenta, si el Redirect URI no coincide exactamente, si la cuenta no tiene Premium o si Spotify limita el acceso de la aplicación.
 - Para usar otra dirección/puerto de Live Server, registrá también esa nueva URL en Redirect URIs y actualizá SPOTIFY_REDIRECT_URI en sputify/sputify.js.
+
+ACTUALIZACIÓN DE BIBLIOTECA — 11/12/2026
+- Sputify contiene 60 canciones en esta versión.
+- Se agregaron 15 pistas nuevas con identificadores de Spotify verificados para abrir la canción correcta: Eminem, Duki, Trueno, Nicki Nicole, Bad Bunny, KAROL G, Feid, Drake y Linkin Park.
+- Las nuevas pistas usan enlaces/URIs oficiales de Spotify; la reproducción completa depende de la cuenta, el territorio y las condiciones de Spotify.

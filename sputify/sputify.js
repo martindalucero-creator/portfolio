@@ -7,9 +7,7 @@
 'use strict';
 
 const SPOTIFY_CLIENT_ID = '3d959bcc6e6b48a1a7f7b89aa0510683';
-// Usa la dirección de la página actual: funciona en Live Server y en GitHub Pages.
-// Ambas direcciones tienen que estar cargadas en el Spotify Developer Dashboard.
-const SPOTIFY_REDIRECT_URI = window.location.origin + window.location.pathname;
+const SPOTIFY_REDIRECT_URI = 'http://127.0.0.1:5500/sputify/sputify.html';
 const SPOTIFY_SCOPES = [
   'streaming',
   'user-read-email',
@@ -67,7 +65,24 @@ const tracks = [
   { id: 42, title: "Gasolina", artist: "Daddy Yankee", album: "Barrio Fino", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-pink", symbol: "DY" },
   { id: 43, title: "Danza Kuduro", artist: "Don Omar, Lucenzo", album: "Meet the Orphans", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-taupe", symbol: "DO" },
   { id: 44, title: "La Bachata", artist: "Manuel Turizo", album: "2000", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "MT" },
-  { id: 45, title: "Despacito", artist: "Luis Fonsi, Daddy Yankee", album: "VIDA", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "LF" }
+  { id: 45, title: "Despacito", artist: "Luis Fonsi, Daddy Yankee", album: "VIDA", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "LF" },
+
+  // Biblioteca ampliada — actualización diaria 11/12/2026
+  { id: 46, title: "Fuel", artist: "Eminem, JID", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-pink", symbol: "E", spotifyId: "5In8B6Om5OKrhwBMB4tXSi" },
+  { id: 47, title: "Temporary", artist: "Eminem, Skylar Grey", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-teal", symbol: "E", spotifyId: "6uMGHQvhZq8YyT4kdnG1L3" },
+  { id: 48, title: "Lucifer", artist: "Eminem, Sly Pyper", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "E", spotifyId: "7rmwxGeUylxyZtMielQEhu" },
+  { id: 49, title: "Habits", artist: "Eminem, White Gold", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-sage", symbol: "E", spotifyId: "7I3RalBqE7ZE0RSxgGlGlm" },
+  { id: 50, title: "Goteo", artist: "Duki", album: "Súper Sangre Joven", genre: "latin", genreLabel: "Latino / Español", cover: "cover-teal", symbol: "D", spotifyId: "1EoEU4HY57qaITp06TkC6B" },
+  { id: 51, title: "Rockstar", artist: "Duki", album: "Freestyle", genre: "latin", genreLabel: "Latino / Español", cover: "cover-pink", symbol: "D", spotifyId: "795q7zLS5A0xgxGOdosEej" },
+  { id: 52, title: "REAL GANGSTA LOVE", artist: "Trueno", album: "EL ÚLTIMO BAILE", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "T", spotifyId: "1pymWRCuZfCd0zdiBJo0Hj" },
+  { id: 53, title: "Wapo Traketero", artist: "Nicki Nicole", album: "Wapo Traketero", genre: "latin", genreLabel: "Latino / Español", cover: "cover-taupe", symbol: "N", spotifyId: "5ctNuquTVDsfMb9jKzsYu0" },
+  { id: 54, title: "MONACO", artist: "Bad Bunny", album: "nadie sabe lo que va a pasar mañana", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "BB", spotifyId: "4MjDJD8cW7iVeWInc2Bdyj" },
+  { id: 55, title: "Efecto", artist: "Bad Bunny", album: "Un Verano Sin Ti", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-pink", symbol: "BB", spotifyId: "5Eax0qFko2dh7Rl2lYs3bx" },
+  { id: 56, title: "Si Antes Te Hubiera Conocido", artist: "KAROL G", album: "Si Antes Te Hubiera Conocido", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-sage", symbol: "KG", spotifyId: "6WatFBLVB0x077xWeoVc2k" },
+  { id: 57, title: "LUNA", artist: "Feid, ATL Jacob", album: "FERXXOCALIPSIS", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "F", spotifyId: "7bywjHOc0wSjGGbj04XbVi" },
+  { id: 58, title: "God's Plan", artist: "Drake", album: "Scorpion", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "D", spotifyId: "6T8cJz5lAqGer9GUHGyelE" },
+  { id: 59, title: "What I've Done", artist: "Linkin Park", album: "Minutes to Midnight", genre: "rock", genreLabel: "Rock", cover: "cover-pink", symbol: "LP", spotifyId: "18lR4BzEs7e3qzc0KVkTpU" },
+  { id: 60, title: "Mamichula", artist: "Trueno, Nicki Nicole, Bizarrap", album: "Atrevido", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "AR", spotifyId: "0TUW9faHNaBmi89wsYGp9y" }
 ];
 
 const trackList = document.getElementById('track-list');
@@ -211,7 +226,7 @@ async function createCodeChallenge(verifier) {
 
 async function beginSpotifyLogin() {
   if (!window.crypto?.subtle) {
-    setStatus('Tu navegador no permite la conexión segura. Abrí Sputify desde una dirección https:// o desde http://127.0.0.1 con Live Server.');
+    setStatus('Tu navegador no permite la conexión segura. Abrí Sputify desde http://127.0.0.1 usando Live Server.');
     return;
   }
   const verifier = randomUrlSafeString(64);
