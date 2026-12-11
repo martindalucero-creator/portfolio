@@ -7,7 +7,9 @@
 'use strict';
 
 const SPOTIFY_CLIENT_ID = '3d959bcc6e6b48a1a7f7b89aa0510683';
-const SPOTIFY_REDIRECT_URI = 'http://127.0.0.1:5500/sputify/sputify.html';
+// Usa la dirección de la página actual: funciona en Live Server y en GitHub Pages.
+// Ambas direcciones tienen que estar cargadas en el Spotify Developer Dashboard.
+const SPOTIFY_REDIRECT_URI = window.location.origin + window.location.pathname;
 const SPOTIFY_SCOPES = [
   'streaming',
   'user-read-email',
@@ -66,8 +68,6 @@ const tracks = [
   { id: 43, title: "Danza Kuduro", artist: "Don Omar, Lucenzo", album: "Meet the Orphans", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-taupe", symbol: "DO" },
   { id: 44, title: "La Bachata", artist: "Manuel Turizo", album: "2000", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "MT" },
   { id: 45, title: "Despacito", artist: "Luis Fonsi, Daddy Yankee", album: "VIDA", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "LF" },
-
-  // Biblioteca ampliada — actualización diaria 11/12/2026
   { id: 46, title: "Fuel", artist: "Eminem, JID", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-pink", symbol: "E", spotifyId: "5In8B6Om5OKrhwBMB4tXSi" },
   { id: 47, title: "Temporary", artist: "Eminem, Skylar Grey", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-teal", symbol: "E", spotifyId: "6uMGHQvhZq8YyT4kdnG1L3" },
   { id: 48, title: "Lucifer", artist: "Eminem, Sly Pyper", album: "The Death of Slim Shady (Coup de Grâce)", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "E", spotifyId: "7rmwxGeUylxyZtMielQEhu" },
@@ -226,7 +226,7 @@ async function createCodeChallenge(verifier) {
 
 async function beginSpotifyLogin() {
   if (!window.crypto?.subtle) {
-    setStatus('Tu navegador no permite la conexión segura. Abrí Sputify desde http://127.0.0.1 usando Live Server.');
+    setStatus('Tu navegador no permite la conexión segura. Abrí Sputify desde una dirección https:// o desde http://127.0.0.1 con Live Server.');
     return;
   }
   const verifier = randomUrlSafeString(64);
