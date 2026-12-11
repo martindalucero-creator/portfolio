@@ -7,7 +7,9 @@
 'use strict';
 
 const SPOTIFY_CLIENT_ID = '3d959bcc6e6b48a1a7f7b89aa0510683';
-const SPOTIFY_REDIRECT_URI = 'http://127.0.0.1:5500/sputify/sputify.html';
+// Usa la dirección de la página actual: funciona en Live Server y en GitHub Pages.
+// Ambas direcciones tienen que estar cargadas en el Spotify Developer Dashboard.
+const SPOTIFY_REDIRECT_URI = window.location.origin + window.location.pathname;
 const SPOTIFY_SCOPES = [
   'streaming',
   'user-read-email',
@@ -209,7 +211,7 @@ async function createCodeChallenge(verifier) {
 
 async function beginSpotifyLogin() {
   if (!window.crypto?.subtle) {
-    setStatus('Tu navegador no permite la conexión segura. Abrí Sputify desde http://127.0.0.1 usando Live Server.');
+    setStatus('Tu navegador no permite la conexión segura. Abrí Sputify desde una dirección https:// o desde http://127.0.0.1 con Live Server.');
     return;
   }
   const verifier = randomUrlSafeString(64);
