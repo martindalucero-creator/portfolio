@@ -527,3 +527,113 @@ body { padding-bottom: 132px; }
   .progress-row { max-width: none; }
   .spotify-connect { min-height: 34px; padding: 0 11px; font-size: 9px; }
 }
+
+
+/* ==========================================================
+   PLAYLISTS PROPIAS, MODO ALEATORIO Y TEXTOS DE COLECCIONES
+========================================================== */
+
+/* Barra lateral: listas con scroll propio */
+.sidebar { overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgba(38,51,47,.25) transparent; }
+.brand { margin-bottom: 22px; }
+.main-nav { margin-bottom: 20px; }
+.sidebar-lists { display: grid; gap: 2px; margin-bottom: 16px; }
+.sidebar-heading { margin-bottom: 8px; }
+.sidebar-add { display: grid; width: 24px; height: 24px; place-items: center; border: 0; border-radius: 50%; background: rgba(255,255,255,.55); color: var(--ink); font-size: 14px; line-height: 1; cursor: pointer; transition: background .18s ease, transform .18s ease; }
+.sidebar-add:hover { background: white; transform: rotate(90deg); }
+.sidebar-playlist.is-active { background: rgba(255,255,255,.58); box-shadow: inset 3px 0 0 var(--pink); }
+.sidebar-playlist strong, .sidebar-playlist small { overflow: hidden; max-width: 150px; text-overflow: ellipsis; white-space: nowrap; }
+.sidebar-empty { width: 100%; padding: 12px; border: 1.5px dashed rgba(38,51,47,.28); border-radius: 12px; background: transparent; color: #4d5a55; font-size: 11px; font-weight: 800; text-align: left; cursor: pointer; transition: background .18s ease; }
+.sidebar-empty:hover { background: rgba(255,255,255,.4); }
+.sidebar-note { margin-top: 6px; }
+@media (max-height: 760px) { .sidebar-note, .sidebar-footer { display: none; } }
+
+/* Tarjetas de género con descripción */
+.mix-card { min-height: 168px; }
+.mix-desc { position: relative; z-index: 2; margin-top: 7px; max-width: 78%; font-size: 10px; font-weight: 700; line-height: 1.35; opacity: .86; }
+
+/* Botones de la cabecera de canciones */
+.heading-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.text-button.is-on, .button.is-on { border-color: var(--pink); background: rgba(217,40,160,.12); color: #A51A7D; }
+.button-secondary.is-on span { color: #A51A7D; }
+
+/* Panel de colección: título, descripción y acciones */
+.collection-panel { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px; margin-bottom: 14px; padding: 18px 20px; border: 1px solid rgba(38,51,47,.09); border-radius: 16px; background: linear-gradient(120deg, #EAF6EF, #F3EEF2); }
+.collection-info { flex: 1 1 320px; min-width: 0; }
+.collection-info h3 { margin: 0 0 6px; color: var(--ink); font-size: 19px; font-weight: 900; letter-spacing: -.6px; overflow-wrap: anywhere; }
+.collection-info p { margin: 0 0 8px; max-width: 620px; color: #55635d; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.collection-info small { color: #7a8a83; font-size: 9px; font-weight: 900; letter-spacing: 1.4px; }
+.collection-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.panel-button { padding: 10px 14px; border: 1px solid rgba(38,51,47,.16); border-radius: 10px; background: rgba(255,255,255,.7); color: var(--ink); font-size: 10px; font-weight: 850; cursor: pointer; transition: background .18s ease, transform .18s ease; }
+.panel-button:hover:not(:disabled) { background: white; transform: translateY(-1px); }
+.panel-button:disabled { opacity: .45; cursor: not-allowed; }
+.panel-button.is-on { border-color: var(--pink); color: #A51A7D; }
+.panel-button.danger { color: #A3322F; }
+.chip-new { border: 1.5px dashed rgba(38,51,47,.3); background: transparent; }
+.empty-state { padding: 26px 16px; text-align: center; color: #66756e; font-size: 12px; line-height: 1.6; }
+
+/* Botones ＋ / ✓ / ✕ de cada fila */
+.col-heart { width: 44px; }
+.list-button { display: inline-grid; width: 28px; height: 28px; place-items: center; border: 1px solid rgba(38,51,47,.14); border-radius: 50%; background: transparent; color: #66756e; font-size: 14px; line-height: 1; cursor: pointer; transition: background .18s ease, color .18s ease, border-color .18s ease; }
+.list-button:hover { border-color: var(--teal); background: #E3F4EE; color: #1d6b5d; }
+.list-button.saved { border-color: transparent; background: #DDF3E8; color: #1d7a55; }
+.list-button.remove:hover { border-color: #d77; background: #FCE9E9; color: #A3322F; }
+
+/* Reproductor: aleatorio */
+.player-shuffle { font-size: 19px; color: #5d6d65; }
+.player-shuffle.active { background: #DDF3E8; color: #137a43; box-shadow: inset 0 0 0 1.5px #1ed760; }
+.player-shuffle:disabled { opacity: 1; cursor: pointer; }
+
+/* Banner "Crear playlist" (ahora es un botón) */
+button.banner-link { cursor: pointer; font-family: inherit; }
+
+/* Diálogo para crear / editar playlists */
+.playlist-dialog { width: min(440px, calc(100% - 28px)); padding: 0; border: 0; border-radius: 20px; background: var(--paper); color: var(--ink); box-shadow: 0 30px 80px rgba(20,40,34,.35); }
+.playlist-dialog::backdrop { background: rgba(26,43,37,.45); backdrop-filter: blur(3px); }
+.playlist-dialog form { display: grid; gap: 16px; padding: 26px; }
+.playlist-dialog h2 { margin: 0; font-size: 22px; font-weight: 900; letter-spacing: -.8px; }
+.field { display: grid; gap: 7px; margin: 0; padding: 0; border: 0; }
+.field > span, .field legend { padding: 0; color: #55635d; font-size: 10px; font-weight: 850; letter-spacing: 1px; text-transform: uppercase; }
+.field em { font-style: normal; text-transform: none; letter-spacing: 0; color: #8a9891; }
+.field input[type="text"], .field textarea { width: 100%; padding: 12px 13px; border: 1.5px solid rgba(38,51,47,.16); border-radius: 11px; background: white; color: var(--ink); font-size: 13px; resize: none; }
+.field input[type="text"]:focus, .field textarea:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 3px rgba(98,128,123,.2); }
+.color-options { display: flex; gap: 10px; margin-top: 7px; }
+.color-choice { position: relative; display: block; width: 38px; height: 38px; cursor: pointer; }
+.color-choice input { position: absolute; inset: 0; z-index: 2; margin: 0; opacity: 0; cursor: pointer; }
+.color-choice span { position: absolute; inset: 0; border-radius: 11px; border: 2px solid transparent; background: currentColor; transition: transform .15s ease; }
+.color-choice.cover-pink { color: var(--pink); background: none; }
+.color-choice.cover-teal { color: var(--teal); background: none; }
+.color-choice.cover-sage { color: var(--sage); background: none; }
+.color-choice.cover-taupe { color: var(--taupe); background: none; }
+.color-choice input:checked + span { border-color: var(--ink); transform: scale(1.1); box-shadow: 0 0 0 3px white inset; }
+.color-choice input:focus-visible + span { outline: 3px solid var(--pink); outline-offset: 2px; }
+.form-error { margin: -4px 0 0; color: #A3322F; font-size: 11px; font-weight: 700; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 10px; }
+
+/* Menú "Agregar a…" */
+.add-menu { position: fixed; z-index: 80; display: grid; width: 230px; max-height: 300px; overflow: auto; padding: 8px; border: 1px solid rgba(38,51,47,.12); border-radius: 14px; background: white; box-shadow: 0 18px 45px rgba(30,55,47,.25); }
+.add-menu[hidden] { display: none; }
+.add-menu-title { margin: 4px 8px 6px; color: #7a8a83; font-size: 9px; font-weight: 900; letter-spacing: 1.4px; text-transform: uppercase; }
+.add-menu-item { display: flex; align-items: center; gap: 9px; width: 100%; padding: 10px; border: 0; border-radius: 9px; background: transparent; color: var(--ink); font-size: 12px; font-weight: 700; text-align: left; cursor: pointer; }
+.add-menu-item:hover, .add-menu-item:focus-visible { background: #EEF6F1; outline: none; }
+.add-menu-item span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.add-menu-check { flex: 0 0 16px; color: #1d7a55; font-weight: 900; }
+.add-menu-new { margin-top: 4px; border-top: 1px solid rgba(38,51,47,.08); border-radius: 0 0 9px 9px; color: #A51A7D; }
+
+/* Aviso breve */
+.toast { position: fixed; z-index: 90; left: 50%; bottom: 128px; max-width: min(460px, calc(100% - 28px)); padding: 12px 18px; border-radius: 12px; background: var(--ink); color: white; font-size: 12px; font-weight: 700; line-height: 1.4; text-align: center; opacity: 0; transform: translate(-50%, 10px); transition: opacity .2s ease, transform .2s ease; pointer-events: none; }
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+.toast[hidden] { display: none; }
+
+@media (max-width: 760px) {
+  .sidebar-lists, .sidebar-heading { display: none; }
+  .collection-panel { padding: 15px; }
+  .toast { bottom: 200px; }
+  .mix-card { min-height: 150px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toast, .sidebar-add { transition: none; }
+}
+
+.cover-sage { background: var(--sage); color: #28564A; }
+.field textarea { font-family: inherit; }

@@ -82,7 +82,118 @@ const tracks = [
   { id: 57, title: "LUNA", artist: "Feid, ATL Jacob", album: "FERXXOCALIPSIS", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "F", spotifyId: "7bywjHOc0wSjGGbj04XbVi" },
   { id: 58, title: "God's Plan", artist: "Drake", album: "Scorpion", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "D", spotifyId: "6T8cJz5lAqGer9GUHGyelE" },
   { id: 59, title: "What I've Done", artist: "Linkin Park", album: "Minutes to Midnight", genre: "rock", genreLabel: "Rock", cover: "cover-pink", symbol: "LP", spotifyId: "18lR4BzEs7e3qzc0KVkTpU" },
-  { id: 60, title: "Mamichula", artist: "Trueno, Nicki Nicole, Bizarrap", album: "Atrevido", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "AR", spotifyId: "0TUW9faHNaBmi89wsYGp9y" }
+  { id: 60, title: "Mamichula", artist: "Trueno, Nicki Nicole, Bizarrap", album: "Atrevido", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "AR", spotifyId: "0TUW9faHNaBmi89wsYGp9y" },
+  { id: 61, title: "HUMBLE.", artist: "Kendrick Lamar", album: "DAMN.", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-teal", symbol: "KL" },
+  { id: 62, title: "SICKO MODE", artist: "Travis Scott, Drake", album: "ASTROWORLD", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "TS" },
+  { id: 63, title: "Lucid Dreams", artist: "Juice WRLD", album: "Goodbye & Good Riddance", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-sage", symbol: "JW" },
+  { id: 64, title: "Hotline Bling", artist: "Drake", album: "Views", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-pink", symbol: "D" },
+  { id: 65, title: "Sunflower", artist: "Post Malone, Swae Lee", album: "Spider-Man: Into the Spider-Verse", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-teal", symbol: "PM" },
+  { id: 66, title: "rockstar", artist: "Post Malone, 21 Savage", album: "beerbongs & bentleys", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "PM" },
+  { id: 67, title: "Gold Digger", artist: "Kanye West, Jamie Foxx", album: "Late Registration", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-sage", symbol: "KW" },
+  { id: 68, title: "Empire State of Mind", artist: "JAY-Z, Alicia Keys", album: "The Blueprint 3", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-pink", symbol: "JZ" },
+  { id: 69, title: "Candy Shop", artist: "50 Cent, Olivia", album: "The Massacre", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-teal", symbol: "50" },
+  { id: 70, title: "Still D.R.E.", artist: "Dr. Dre, Snoop Dogg", album: "2001", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-taupe", symbol: "DR" },
+  { id: 71, title: "Juicy", artist: "The Notorious B.I.G.", album: "Ready to Die", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-sage", symbol: "BIG" },
+  { id: 72, title: "N.Y. State of Mind", artist: "Nas", album: "Illmatic", genre: "hiphop", genreLabel: "Rap / Hip-hop", cover: "cover-pink", symbol: "N" },
+  { id: 73, title: "Bohemian Rhapsody", artist: "Queen", album: "A Night at the Opera", genre: "rock", genreLabel: "Rock", cover: "cover-teal", symbol: "Q" },
+  { id: 74, title: "Smells Like Teen Spirit", artist: "Nirvana", album: "Nevermind", genre: "rock", genreLabel: "Rock", cover: "cover-taupe", symbol: "N" },
+  { id: 75, title: "Come as You Are", artist: "Nirvana", album: "Nevermind", genre: "rock", genreLabel: "Rock", cover: "cover-sage", symbol: "N" },
+  { id: 76, title: "Seven Nation Army", artist: "The White Stripes", album: "Elephant", genre: "rock", genreLabel: "Rock", cover: "cover-pink", symbol: "WS" },
+  { id: 77, title: "Mr. Brightside", artist: "The Killers", album: "Hot Fuss", genre: "rock", genreLabel: "Rock", cover: "cover-teal", symbol: "K" },
+  { id: 78, title: "Do I Wanna Know?", artist: "Arctic Monkeys", album: "AM", genre: "rock", genreLabel: "Rock", cover: "cover-taupe", symbol: "AM" },
+  { id: 79, title: "Sweet Child O' Mine", artist: "Guns N' Roses", album: "Appetite for Destruction", genre: "rock", genreLabel: "Rock", cover: "cover-sage", symbol: "GR" },
+  { id: 80, title: "Back In Black", artist: "AC/DC", album: "Back in Black", genre: "rock", genreLabel: "Rock", cover: "cover-pink", symbol: "AC" },
+  { id: 81, title: "Under the Bridge", artist: "Red Hot Chili Peppers", album: "Blood Sugar Sex Magik", genre: "rock", genreLabel: "Rock", cover: "cover-teal", symbol: "RH" },
+  { id: 82, title: "Crawling", artist: "Linkin Park", album: "Hybrid Theory", genre: "rock", genreLabel: "Rock", cover: "cover-taupe", symbol: "LP" },
+  { id: 83, title: "Breaking the Habit", artist: "Linkin Park", album: "Meteora", genre: "rock", genreLabel: "Rock", cover: "cover-sage", symbol: "LP" },
+  { id: 84, title: "Zombie", artist: "The Cranberries", album: "No Need to Argue", genre: "rock", genreLabel: "Rock", cover: "cover-pink", symbol: "CR" },
+  { id: 85, title: "De Música Ligera", artist: "Soda Stereo", album: "Canción Animal", genre: "rock", genreLabel: "Rock", cover: "cover-teal", symbol: "SS" },
+  { id: 86, title: "Persiana Americana", artist: "Soda Stereo", album: "Signos", genre: "rock", genreLabel: "Rock", cover: "cover-taupe", symbol: "SS" },
+  { id: 87, title: "Ya Nadie Va a Escuchar Tu Remera", artist: "Patricio Rey y sus Redonditos de Ricota", album: "Oktubre", genre: "rock", genreLabel: "Rock", cover: "cover-sage", symbol: "PR" },
+  { id: 88, title: "Shape of You", artist: "Ed Sheeran", album: "÷ (Divide)", genre: "pop", genreLabel: "Pop", cover: "cover-pink", symbol: "ES" },
+  { id: 89, title: "bad guy", artist: "Billie Eilish", album: "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?", genre: "pop", genreLabel: "Pop", cover: "cover-teal", symbol: "BE" },
+  { id: 90, title: "As It Was", artist: "Harry Styles", album: "Harry's House", genre: "pop", genreLabel: "Pop", cover: "cover-taupe", symbol: "HS" },
+  { id: 91, title: "Watermelon Sugar", artist: "Harry Styles", album: "Fine Line", genre: "pop", genreLabel: "Pop", cover: "cover-sage", symbol: "HS" },
+  { id: 92, title: "Flowers", artist: "Miley Cyrus", album: "Endless Summer Vacation", genre: "pop", genreLabel: "Pop", cover: "cover-pink", symbol: "MC" },
+  { id: 93, title: "Anti-Hero", artist: "Taylor Swift", album: "Midnights", genre: "pop", genreLabel: "Pop", cover: "cover-teal", symbol: "TS" },
+  { id: 94, title: "good 4 u", artist: "Olivia Rodrigo", album: "SOUR", genre: "pop", genreLabel: "Pop", cover: "cover-taupe", symbol: "OR" },
+  { id: 95, title: "Don't Start Now", artist: "Dua Lipa", album: "Future Nostalgia", genre: "pop", genreLabel: "Pop", cover: "cover-sage", symbol: "DL" },
+  { id: 96, title: "Uptown Funk", artist: "Mark Ronson, Bruno Mars", album: "Uptown Special", genre: "pop", genreLabel: "Pop", cover: "cover-pink", symbol: "MR" },
+  { id: 97, title: "Save Your Tears", artist: "The Weeknd", album: "After Hours", genre: "pop", genreLabel: "Pop", cover: "cover-teal", symbol: "TW" },
+  { id: 98, title: "Espresso", artist: "Sabrina Carpenter", album: "Short n' Sweet", genre: "pop", genreLabel: "Pop", cover: "cover-taupe", symbol: "SC" },
+  { id: 99, title: "Despechá", artist: "ROSALÍA", album: "MOTOMAMI +", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "R" },
+  { id: 100, title: "TQG", artist: "KAROL G, Shakira", album: "MAÑANA SERÁ BONITO (Bichota Season)", genre: "latin", genreLabel: "Latino / Español", cover: "cover-pink", symbol: "KG" },
+  { id: 101, title: "La Camisa Negra", artist: "Juanes", album: "Mi Sangre", genre: "latin", genreLabel: "Latino / Español", cover: "cover-teal", symbol: "J" },
+  { id: 102, title: "Vivir Mi Vida", artist: "Marc Anthony", album: "3.0", genre: "latin", genreLabel: "Latino / Español", cover: "cover-taupe", symbol: "MA" },
+  { id: 103, title: "Bailando", artist: "Enrique Iglesias, Descemer Bueno, Gente de Zona", album: "Sex and Love", genre: "latin", genreLabel: "Latino / Español", cover: "cover-sage", symbol: "EI" },
+  { id: 104, title: "Ojos Así", artist: "Shakira", album: "Dónde Están los Ladrones?", genre: "latin", genreLabel: "Latino / Español", cover: "cover-pink", symbol: "SH" },
+  { id: 105, title: "Corazón Partío", artist: "Alejandro Sanz", album: "El Alma al Aire", genre: "latin", genreLabel: "Latino / Español", cover: "cover-teal", symbol: "AS" },
+  { id: 106, title: "Safaera", artist: "Bad Bunny, Jowell & Randy, Ñengo Flow", album: "YHLQMDLG", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-taupe", symbol: "BB" },
+  { id: 107, title: "Vete", artist: "Bad Bunny", album: "YHLQMDLG", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-sage", symbol: "BB" },
+  { id: 108, title: "Ojitos Lindos", artist: "Bad Bunny, Bomba Estéreo", album: "Un Verano Sin Ti", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-pink", symbol: "BB" },
+  { id: 109, title: "Mía", artist: "Bad Bunny, Drake", album: "X 100PRE", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "BB" },
+  { id: 110, title: "Taki Taki", artist: "DJ Snake, Selena Gomez, Ozuna, Cardi B", album: "Carte Blanche", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-taupe", symbol: "DJ" },
+  { id: 111, title: "Pepas", artist: "Farruko", album: "Pepas", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-sage", symbol: "FA" },
+  { id: 112, title: "Mayores", artist: "Becky G, Bad Bunny", album: "Mayores", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-pink", symbol: "BG" },
+  { id: 113, title: "Dura", artist: "Daddy Yankee", album: "Dura", genre: "reggaeton", genreLabel: "Reggaetón", cover: "cover-teal", symbol: "DY" }
+];
+
+/* ==========================================================
+   COLECCIONES, PLAYLISTS PROPIAS Y MODO ALEATORIO
+========================================================== */
+const COLLECTIONS = {
+  all: {
+    title: 'Toda la biblioteca',
+    description: 'Todos los temas de Sputify en un solo lugar. Buscá, mezclá o sumá canciones a tus propias playlists.',
+    cover: 'cover-teal', symbol: '♫'
+  },
+  favorites: {
+    title: 'Tus favoritos',
+    description: 'Los temas que marcaste con ♥. Esta lista crece sola cada vez que tocás un corazón.',
+    tagline: 'Tu colección personal',
+    cover: 'cover-pink', symbol: '♥',
+    empty: 'Todavía no tenés favoritos. Tocá el ♥ de cualquier canción para guardarla acá.'
+  },
+  hiphop: {
+    title: 'Rap / Hip-hop',
+    description: 'Rimas rápidas y bases pesadas, de los clásicos de Eminem y 50 Cent a Kendrick y Drake. Ideal para concentrarte o salir a caminar.',
+    tagline: 'Eminem, Kendrick',
+    cover: 'cover-pink', symbol: 'E'
+  },
+  rock: {
+    title: 'Rock',
+    description: 'Guitarras fuertes y estribillos para cantar a los gritos: rock alternativo, clásicos de siempre y rock nacional.',
+    tagline: 'Linkin Park, Queen',
+    cover: 'cover-teal', symbol: '♫'
+  },
+  pop: {
+    title: 'Pop',
+    description: 'Hits pegadizos para cualquier momento del día. Melodías simples que se quedan dando vueltas en la cabeza.',
+    tagline: 'Dua Lipa, Harry Styles',
+    cover: 'cover-sage', symbol: '✦'
+  },
+  latin: {
+    title: 'En español',
+    description: 'Trap, pop y baladas en español, con mucha música argentina: Duki, Trueno, Bizarrap y más.',
+    tagline: 'Duki, Bizarrap',
+    cover: 'cover-taupe', symbol: 'AR'
+  },
+  reggaeton: {
+    title: 'Reggaetón',
+    description: 'Perreo, verano y los clásicos que no pueden faltar en ninguna previa. De Daddy Yankee a Bad Bunny.',
+    tagline: 'Bad Bunny, KAROL G',
+    cover: 'cover-sage', symbol: '♪'
+  }
+};
+const GENRE_KEYS = ['hiphop', 'rock', 'pop', 'latin', 'reggaeton'];
+const PLAYLISTS_KEY = 'sputify-playlists';
+const SHUFFLE_KEY = 'sputify-shuffle';
+const MAX_PLAYLISTS = 30;
+const PLAYLIST_COLORS = [
+  { cover: 'cover-pink', label: 'Rosa' },
+  { cover: 'cover-teal', label: 'Verde' },
+  { cover: 'cover-sage', label: 'Salvia' },
+  { cover: 'cover-taupe', label: 'Arena' }
 ];
 
 const trackList = document.getElementById('track-list');
@@ -112,6 +223,35 @@ let spotifyDeviceId = null;
 let spotifySdkLoading = false;
 let spotifySdkReady = false;
 let pendingTrackId = Number(sessionStorage.getItem(PENDING_TRACK_KEY)) || null;
+let playlists = readPlaylists();
+let shuffleOn = readShuffle();
+let shufflePlayed = new Set();
+let playHistory = [];
+let playbackSnapshot = null;
+let lastAutoAdvance = 0;
+let seekDragging = false;
+let addMenuTrackId = null;
+let dialogContext = { editId: null, addTrackId: null };
+let toastTimer = null;
+
+const shuffleButton = document.getElementById('shuffle-toggle');
+const sidebarLists = document.getElementById('sidebar-lists');
+const userLists = document.getElementById('user-lists');
+const collectionTitle = document.getElementById('collection-title');
+const collectionDescription = document.getElementById('collection-description');
+const collectionMeta = document.getElementById('collection-meta');
+const collectionActions = document.getElementById('collection-actions');
+const addMenu = document.getElementById('add-menu');
+const playlistDialog = document.getElementById('playlist-dialog');
+const playlistForm = document.getElementById('playlist-form');
+const playlistNameInput = document.getElementById('playlist-name');
+const playlistDescriptionInput = document.getElementById('playlist-description');
+const playlistError = document.getElementById('playlist-error');
+const colorOptions = document.getElementById('color-options');
+const dialogTitle = document.getElementById('dialog-title');
+const dialogSave = document.getElementById('dialog-save');
+const toastBox = document.getElementById('toast');
+const emptyText = document.getElementById('empty-text');
 
 function readFavorites() {
   try {
@@ -123,6 +263,68 @@ function readFavorites() {
 function saveFavorites() {
   try { localStorage.setItem('sputify-favorites', JSON.stringify([...favoriteIds])); }
   catch (error) { /* Los favoritos siguen funcionando durante esta sesión. */ }
+}
+
+function readPlaylists() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(PLAYLISTS_KEY) || '[]');
+    if (!Array.isArray(saved)) return [];
+    return saved
+      .filter(item => item && typeof item.id === 'string' && typeof item.name === 'string')
+      .slice(0, MAX_PLAYLISTS)
+      .map(item => ({
+        id: item.id,
+        name: item.name.slice(0, 40),
+        description: typeof item.description === 'string' ? item.description.slice(0, 120) : '',
+        cover: PLAYLIST_COLORS.some(color => color.cover === item.cover) ? item.cover : 'cover-pink',
+        trackIds: Array.isArray(item.trackIds)
+          ? [...new Set(item.trackIds.map(Number).filter(id => tracks.some(track => track.id === id)))]
+          : []
+      }));
+  } catch (error) { return []; }
+}
+
+function savePlaylists() {
+  try { localStorage.setItem(PLAYLISTS_KEY, JSON.stringify(playlists)); }
+  catch (error) { showToast('No se pudo guardar en este navegador. La playlist sigue disponible mientras no cierres la página.'); }
+}
+
+function readShuffle() {
+  try { return localStorage.getItem(SHUFFLE_KEY) === '1'; }
+  catch (error) { return false; }
+}
+
+function saveShuffle() {
+  try { localStorage.setItem(SHUFFLE_KEY, shuffleOn ? '1' : '0'); }
+  catch (error) { /* El modo aleatorio sigue activo durante esta sesión. */ }
+}
+
+function getPlaylist(id) {
+  return playlists.find(list => list.id === id) || null;
+}
+
+function activePlaylist() {
+  return activeFilter.startsWith('pl:') ? getPlaylist(activeFilter.slice(3)) : null;
+}
+
+function createId() {
+  return `p${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+}
+
+function pluralSongs(count) {
+  return `${count} ${count === 1 ? 'canción' : 'canciones'}`;
+}
+
+function showToast(message) {
+  if (!toastBox) return;
+  toastBox.textContent = message;
+  toastBox.hidden = false;
+  toastBox.classList.add('is-visible');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toastBox.classList.remove('is-visible');
+    toastBox.hidden = true;
+  }, 3200);
 }
 
 function readSpotifyTokens() {
@@ -177,14 +379,19 @@ function getTrackById(id) {
   return tracks.find(track => track.id === Number(id)) || null;
 }
 
+function getBaseTracks() {
+  const list = activePlaylist();
+  if (list) return list.trackIds.map(getTrackById).filter(Boolean);
+  if (activeFilter === 'all') return tracks;
+  if (activeFilter === 'favorites') return tracks.filter(track => favoriteIds.has(track.id));
+  return tracks.filter(track => track.genre === activeFilter);
+}
+
 function getVisibleTracks() {
   const query = searchQuery.trim().toLocaleLowerCase('es');
-  return tracks.filter(track => {
-    const matchesFilter = activeFilter === 'all'
-      || (activeFilter === 'favorites' && favoriteIds.has(track.id))
-      || track.genre === activeFilter;
+  return getBaseTracks().filter(track => {
     const searchable = `${track.title} ${track.artist} ${track.album} ${track.genreLabel}`.toLocaleLowerCase('es');
-    return matchesFilter && (!query || searchable.includes(query));
+    return !query || searchable.includes(query);
   });
 }
 
@@ -410,9 +617,14 @@ async function resolveSpotifyTrackId(track) {
   return match.id;
 }
 
-async function playTrack(id) {
+async function playTrack(id, { fromHistory = false } = {}) {
   const track = getTrackById(id);
   if (!track) return;
+  if (!fromHistory && playHistory[playHistory.length - 1] !== track.id) {
+    playHistory.push(track.id);
+    if (playHistory.length > 100) playHistory.shift();
+  }
+  shufflePlayed.add(track.id);
   updatePlayerMetadata(track);
   pendingTrackId = track.id;
   sessionStorage.setItem(PENDING_TRACK_KEY, String(track.id));
@@ -449,23 +661,52 @@ function formatTime(milliseconds) {
 function updatePlaybackState(state) {
   if (!state) return;
   const current = state.track_window?.current_track;
+  const previous = playbackSnapshot;
+  const finished = Boolean(previous && !previous.paused && state.paused && state.position === 0
+    && current && previous.trackId === current.id
+    && previous.position + (Date.now() - previous.time) >= previous.duration - 3500);
+  playbackSnapshot = {
+    paused: state.paused,
+    position: state.position || 0,
+    duration: state.duration || 0,
+    trackId: current?.id || null,
+    time: Date.now()
+  };
+
   if (current) {
     const track = tracks.find(item => item.spotifyId === current.id);
     if (track && track.id !== currentTrackId) updatePlayerMetadata(track);
   }
   playPauseButton.textContent = state.paused ? '▶' : 'Ⅱ';
   playPauseButton.setAttribute('aria-label', state.paused ? 'Reproducir' : 'Pausar');
-  seekBar.max = String(state.duration || 1);
-  seekBar.value = String(state.position || 0);
-  elapsedLabel.textContent = formatTime(state.position);
+  if (!seekDragging) {
+    seekBar.max = String(state.duration || 1);
+    seekBar.value = String(state.position || 0);
+    elapsedLabel.textContent = formatTime(state.position);
+  }
   durationLabel.textContent = formatTime(state.duration);
+
+  if (finished && Date.now() - lastAutoAdvance > 2500) {
+    lastAutoAdvance = Date.now();
+    moveWithinSelection(1);
+    return;
+  }
   if (state.paused && state.position === 0) setStatus('Listo para reproducir desde Spotify.');
 }
 
+// La barra avanza sola entre eventos del SDK.
+setInterval(() => {
+  if (!playbackSnapshot || playbackSnapshot.paused || seekDragging) return;
+  const position = Math.min(playbackSnapshot.duration, playbackSnapshot.position + (Date.now() - playbackSnapshot.time));
+  seekBar.value = String(position);
+  elapsedLabel.textContent = formatTime(position);
+}, 500);
+
 function renderTrackList() {
   const visibleTracks = getVisibleTracks();
+  const inPlaylistView = Boolean(activePlaylist());
   trackList.replaceChildren();
-  emptyState.hidden = visibleTracks.length > 0;
+  updateEmptyState(visibleTracks.length);
 
   visibleTracks.forEach(track => {
     const row = document.createElement('tr');
@@ -479,8 +720,8 @@ function renderTrackList() {
     loadButton.className = 'row-play';
     loadButton.type = 'button';
     loadButton.dataset.playId = String(track.id);
-    loadButton.textContent = track.id === currentTrackId ? '▶' : '▶';
-    loadButton.setAttribute('aria-label', `Reproducir ${track.title} en Spotify`);
+    loadButton.textContent = '▶';
+    loadButton.setAttribute('aria-label', `Reproducir ${track.title}`);
     numberCell.appendChild(loadButton);
 
     const titleCell = document.createElement('td');
@@ -512,6 +753,27 @@ function renderTrackList() {
     albumCell.className = 'album-name';
     albumCell.textContent = track.album;
 
+    const listCell = document.createElement('td');
+    listCell.style.textAlign = 'center';
+    const listButton = document.createElement('button');
+    listButton.type = 'button';
+    if (inPlaylistView) {
+      listButton.className = 'list-button remove';
+      listButton.dataset.removeId = String(track.id);
+      listButton.textContent = '✕';
+      listButton.setAttribute('aria-label', `Quitar ${track.title} de esta playlist`);
+      listButton.title = 'Quitar de esta playlist';
+    } else {
+      const saved = playlists.some(list => list.trackIds.includes(track.id));
+      listButton.className = `list-button${saved ? ' saved' : ''}`;
+      listButton.dataset.addId = String(track.id);
+      listButton.textContent = saved ? '✓' : '＋';
+      listButton.setAttribute('aria-label', `Agregar ${track.title} a una playlist`);
+      listButton.setAttribute('aria-haspopup', 'menu');
+      listButton.title = 'Agregar a una playlist';
+    }
+    listCell.appendChild(listButton);
+
     const favoriteCell = document.createElement('td');
     favoriteCell.style.textAlign = 'center';
     const favoriteButton = document.createElement('button');
@@ -524,9 +786,132 @@ function renderTrackList() {
     favoriteButton.textContent = liked ? '♥' : '♡';
     favoriteCell.appendChild(favoriteButton);
 
-    row.append(numberCell, titleCell, albumCell, favoriteCell);
+    row.append(numberCell, titleCell, albumCell, listCell, favoriteCell);
     trackList.appendChild(row);
   });
+}
+
+function updateEmptyState(visibleCount) {
+  emptyState.hidden = visibleCount > 0;
+  if (visibleCount > 0) return;
+  const list = activePlaylist();
+  if (searchQuery.trim()) {
+    emptyText.textContent = 'No encontramos canciones con esa búsqueda. Probá con otro título o artista.';
+  } else if (list) {
+    emptyText.textContent = 'Esta playlist está vacía. Volvé a “Todas las canciones” y tocá ＋ en un tema para agregarlo.';
+  } else if (activeFilter === 'favorites') {
+    emptyText.textContent = COLLECTIONS.favorites.empty;
+  } else {
+    emptyText.textContent = 'No hay canciones en esta colección todavía.';
+  }
+}
+
+function getCollectionInfo() {
+  const list = activePlaylist();
+  if (list) {
+    return {
+      title: list.name,
+      description: list.description || 'Una playlist armada por vos. Sumá más temas con el botón ＋ de la biblioteca.',
+      cover: list.cover, symbol: '♫', isPlaylist: true
+    };
+  }
+  return { ...(COLLECTIONS[activeFilter] || COLLECTIONS.all), isPlaylist: false };
+}
+
+function renderCollectionPanel() {
+  const info = getCollectionInfo();
+  const count = getBaseTracks().length;
+  collectionTitle.textContent = info.title;
+  collectionDescription.textContent = info.description;
+  collectionMeta.textContent = info.isPlaylist ? `PLAYLIST · ${pluralSongs(count)}` : `${pluralSongs(count)}`;
+
+  collectionActions.replaceChildren();
+  const actions = [
+    ['play', '▶ Reproducir'],
+    ['shuffle', '⤮ Aleatorio']
+  ];
+  if (info.isPlaylist) actions.push(['edit', '✎ Editar'], ['delete', '🗑 Eliminar']);
+  actions.forEach(([name, label]) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = `panel-button${name === 'delete' ? ' danger' : ''}`;
+    button.dataset.panelAction = name;
+    button.textContent = label;
+    if ((name === 'play' || name === 'shuffle') && count === 0) button.disabled = true;
+    collectionActions.appendChild(button);
+  });
+}
+
+function renderSidebar() {
+  const makeItem = (key, info, subtitle, active) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = `sidebar-playlist${active ? ' is-active' : ''}`;
+    button.dataset.mix = key;
+    const cover = document.createElement('span');
+    cover.className = `sidebar-cover ${info.cover}`;
+    cover.textContent = info.symbol;
+    const text = document.createElement('span');
+    const strong = document.createElement('strong');
+    strong.textContent = info.title;
+    const small = document.createElement('small');
+    small.textContent = subtitle;
+    text.append(strong, small);
+    button.append(cover, text);
+    return button;
+  };
+
+  sidebarLists.replaceChildren();
+  ['favorites', ...GENRE_KEYS].forEach(key => {
+    const info = COLLECTIONS[key];
+    const count = key === 'favorites'
+      ? favoriteIds.size
+      : tracks.filter(track => track.genre === key).length;
+    sidebarLists.appendChild(makeItem(key, info, key === 'favorites' ? `${count} ${count === 1 ? 'tema' : 'temas'} · ${info.tagline}` : `${count} temas · ${info.tagline}`, activeFilter === key));
+  });
+
+  userLists.replaceChildren();
+  if (!playlists.length) {
+    const hint = document.createElement('button');
+    hint.type = 'button';
+    hint.className = 'sidebar-empty';
+    hint.dataset.newPlaylist = '';
+    hint.textContent = '＋ Creá tu primera playlist';
+    userLists.appendChild(hint);
+  }
+  playlists.forEach(list => {
+    userLists.appendChild(makeItem(`pl:${list.id}`, { title: list.name, cover: list.cover, symbol: list.name.trim().charAt(0).toUpperCase() || '♫' },
+      `${list.trackIds.length} ${list.trackIds.length === 1 ? 'tema' : 'temas'}`, activeFilter === `pl:${list.id}`));
+  });
+}
+
+function renderPlaylistChips() {
+  const row = document.querySelector('.filter-row');
+  if (!row) return;
+  row.querySelectorAll('[data-dynamic]').forEach(chip => chip.remove());
+  playlists.forEach(list => {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = `filter-chip${activeFilter === `pl:${list.id}` ? ' active' : ''}`;
+    chip.dataset.filter = `pl:${list.id}`;
+    chip.dataset.dynamic = '';
+    chip.textContent = `♫ ${list.name}`;
+    row.appendChild(chip);
+  });
+  const add = document.createElement('button');
+  add.type = 'button';
+  add.className = 'filter-chip chip-new';
+  add.dataset.dynamic = '';
+  add.dataset.newPlaylist = '';
+  add.textContent = '＋ Nueva playlist';
+  row.appendChild(add);
+}
+
+function refreshViews() {
+  renderTrackList();
+  renderCollectionPanel();
+  renderSidebar();
+  renderPlaylistChips();
 }
 
 function toggleFavorite(id) {
@@ -535,59 +920,335 @@ function toggleFavorite(id) {
   if (favoriteIds.has(numericId)) favoriteIds.delete(numericId);
   else favoriteIds.add(numericId);
   saveFavorites();
-  renderTrackList();
   if (currentTrackId) updatePlayerMetadata(getTrackById(currentTrackId));
+  renderCollectionPanel();
+  renderSidebar();
 }
 
 function setFilter(filter) {
   activeFilter = filter;
+  shufflePlayed = new Set();
   document.querySelectorAll('[data-filter]').forEach(button => {
     button.classList.toggle('active', button.dataset.filter === filter);
   });
-  renderTrackList();
+  refreshViews();
 }
 
-function loadFirstVisible() {
-  const selection = getVisibleTracks();
+function selectionTracks() {
+  const visible = getVisibleTracks();
+  return visible.length ? visible : [];
+}
+
+function pickRandomTrack(selection) {
+  const others = selection.filter(track => track.id !== currentTrackId);
+  if (!others.length) return selection[0] || null;
+  let pool = others.filter(track => !shufflePlayed.has(track.id));
+  if (!pool.length) {
+    shufflePlayed = new Set([currentTrackId]);
+    pool = others;
+  }
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+function startSelection({ forceShuffle = false } = {}) {
+  const selection = selectionTracks();
   if (!selection.length) {
     setStatus('No hay canciones en esta selección todavía.');
+    showToast('No hay canciones para reproducir en esta lista.');
     return;
   }
-  playTrack(selection[0].id);
+  if (forceShuffle && !shuffleOn) setShuffle(true);
+  shufflePlayed = new Set();
+  if (shuffleOn) {
+    const track = selection[Math.floor(Math.random() * selection.length)];
+    playTrack(track.id);
+  } else {
+    playTrack(selection[0].id);
+  }
 }
 
 function moveWithinSelection(direction) {
-  const selection = getVisibleTracks().length ? getVisibleTracks() : tracks;
-  let index = selection.findIndex(track => track.id === currentTrackId);
-  if (index < 0) index = 0;
-  const nextIndex = (index + direction + selection.length) % selection.length;
-  playTrack(selection[nextIndex].id);
+  const selection = selectionTracks();
+  const pool = selection.length ? selection : tracks;
+  if (shuffleOn) {
+    if (direction < 0 && playHistory.length > 1) {
+      playHistory.pop();
+      playTrack(playHistory[playHistory.length - 1], { fromHistory: true });
+      return;
+    }
+    const track = pickRandomTrack(pool);
+    if (track) playTrack(track.id);
+    return;
+  }
+  let index = pool.findIndex(track => track.id === currentTrackId);
+  if (index < 0) index = direction > 0 ? -1 : 0;
+  const nextIndex = (index + direction + pool.length) % pool.length;
+  playTrack(pool[nextIndex].id);
+}
+
+function setShuffle(value) {
+  shuffleOn = Boolean(value);
+  shufflePlayed = new Set(currentTrackId ? [currentTrackId] : []);
+  saveShuffle();
+  if (shuffleButton) {
+    shuffleButton.classList.toggle('active', shuffleOn);
+    shuffleButton.setAttribute('aria-pressed', String(shuffleOn));
+    shuffleButton.title = shuffleOn ? 'Modo aleatorio activado' : 'Modo aleatorio desactivado';
+  }
+  document.querySelectorAll('[data-shuffle-all],[data-panel-action="shuffle"]').forEach(button => {
+    button.classList.toggle('is-on', shuffleOn);
+  });
+}
+
+/* ---------- Playlists: crear, editar, eliminar y agregar temas ---------- */
+function openPlaylistDialog({ editId = null, addTrackId = null } = {}) {
+  closeAddMenu();
+  const editing = editId ? getPlaylist(editId) : null;
+  if (!editing && playlists.length >= MAX_PLAYLISTS) {
+    showToast(`Llegaste al máximo de ${MAX_PLAYLISTS} playlists. Eliminá alguna para crear otra.`);
+    return;
+  }
+  dialogContext = { editId: editing ? editing.id : null, addTrackId };
+  dialogTitle.textContent = editing ? 'Editar playlist' : 'Nueva playlist';
+  dialogSave.textContent = editing ? 'Guardar cambios' : 'Crear playlist';
+  playlistNameInput.value = editing ? editing.name : '';
+  playlistDescriptionInput.value = editing ? editing.description : '';
+  playlistError.hidden = true;
+
+  const selected = editing ? editing.cover : PLAYLIST_COLORS[playlists.length % PLAYLIST_COLORS.length].cover;
+  colorOptions.replaceChildren();
+  PLAYLIST_COLORS.forEach(color => {
+    const label = document.createElement('label');
+    label.className = `color-choice ${color.cover}`;
+    const input = document.createElement('input');
+    input.type = 'radio';
+    input.name = 'cover';
+    input.value = color.cover;
+    input.checked = color.cover === selected;
+    input.setAttribute('aria-label', color.label);
+    const dot = document.createElement('span');
+    dot.setAttribute('aria-hidden', 'true');
+    label.append(input, dot);
+    colorOptions.appendChild(label);
+  });
+
+  if (typeof playlistDialog.showModal === 'function') playlistDialog.showModal();
+  else playlistDialog.setAttribute('open', '');
+  playlistNameInput.focus();
+}
+
+function closePlaylistDialog() {
+  if (typeof playlistDialog.close === 'function') playlistDialog.close();
+  else playlistDialog.removeAttribute('open');
+}
+
+function submitPlaylistForm(event) {
+  event.preventDefault();
+  const name = playlistNameInput.value.trim().replace(/\s+/g, ' ');
+  const description = playlistDescriptionInput.value.trim().replace(/\s+/g, ' ');
+  const cover = playlistForm.querySelector('input[name="cover"]:checked')?.value || 'cover-pink';
+  const duplicated = playlists.some(list => list.id !== dialogContext.editId && list.name.toLocaleLowerCase('es') === name.toLocaleLowerCase('es'));
+
+  if (!name) { playlistError.textContent = 'Poné un nombre para tu playlist.'; playlistError.hidden = false; playlistNameInput.focus(); return; }
+  if (duplicated) { playlistError.textContent = 'Ya tenés una playlist con ese nombre. Probá con otro.'; playlistError.hidden = false; playlistNameInput.focus(); return; }
+
+  if (dialogContext.editId) {
+    const list = getPlaylist(dialogContext.editId);
+    if (list) Object.assign(list, { name, description, cover });
+    savePlaylists();
+    closePlaylistDialog();
+    refreshViews();
+    showToast(`Guardaste los cambios de “${name}”.`);
+    return;
+  }
+
+  const list = { id: createId(), name, description, cover, trackIds: [] };
+  const addId = dialogContext.addTrackId;
+  if (addId && getTrackById(addId)) list.trackIds.push(Number(addId));
+  playlists.push(list);
+  savePlaylists();
+  closePlaylistDialog();
+  if (addId) {
+    refreshViews();
+    showToast(`Creaste “${name}” y agregaste el tema.`);
+  } else {
+    setFilter(`pl:${list.id}`);
+    document.getElementById('canciones').scrollIntoView({ behavior: 'smooth' });
+    showToast(`Creaste “${name}”. Agregá temas con el botón ＋.`);
+  }
+}
+
+function deletePlaylist(id) {
+  const list = getPlaylist(id);
+  if (!list) return;
+  if (!window.confirm(`¿Eliminar la playlist “${list.name}”? Las canciones no se borran de la biblioteca.`)) return;
+  playlists = playlists.filter(item => item.id !== id);
+  savePlaylists();
+  if (activeFilter === `pl:${id}`) setFilter('all'); else refreshViews();
+  showToast(`Eliminaste “${list.name}”.`);
+}
+
+function toggleTrackInPlaylist(playlistId, trackId) {
+  const list = getPlaylist(playlistId);
+  const id = Number(trackId);
+  if (!list || !getTrackById(id)) return;
+  const index = list.trackIds.indexOf(id);
+  if (index >= 0) {
+    list.trackIds.splice(index, 1);
+    showToast(`Quitaste el tema de “${list.name}”.`);
+  } else {
+    list.trackIds.push(id);
+    showToast(`Agregaste el tema a “${list.name}”.`);
+  }
+  savePlaylists();
+  refreshViews();
+}
+
+function removeFromActivePlaylist(trackId) {
+  const list = activePlaylist();
+  if (!list) return;
+  list.trackIds = list.trackIds.filter(id => id !== Number(trackId));
+  savePlaylists();
+  refreshViews();
+  showToast(`Quitaste el tema de “${list.name}”.`);
+}
+
+function openAddMenu(button, trackId) {
+  if (addMenuTrackId === Number(trackId) && !addMenu.hidden) { closeAddMenu(); return; }
+  addMenuTrackId = Number(trackId);
+  addMenu.replaceChildren();
+
+  const heading = document.createElement('p');
+  heading.className = 'add-menu-title';
+  heading.textContent = 'Agregar a…';
+  addMenu.appendChild(heading);
+
+  playlists.forEach(list => {
+    const item = document.createElement('button');
+    item.type = 'button';
+    item.className = 'add-menu-item';
+    item.setAttribute('role', 'menuitemcheckbox');
+    const included = list.trackIds.includes(addMenuTrackId);
+    item.setAttribute('aria-checked', String(included));
+    item.dataset.togglePlaylist = list.id;
+    const mark = document.createElement('span');
+    mark.className = 'add-menu-check';
+    mark.textContent = included ? '✓' : '';
+    const label = document.createElement('span');
+    label.textContent = list.name;
+    item.append(mark, label);
+    addMenu.appendChild(item);
+  });
+
+  const create = document.createElement('button');
+  create.type = 'button';
+  create.className = 'add-menu-item add-menu-new';
+  create.dataset.newPlaylistFor = String(addMenuTrackId);
+  create.setAttribute('role', 'menuitem');
+  create.textContent = '＋ Nueva playlist';
+  addMenu.appendChild(create);
+
+  addMenu.hidden = false;
+  const rect = button.getBoundingClientRect();
+  const menuWidth = addMenu.offsetWidth;
+  const menuHeight = addMenu.offsetHeight;
+  const left = Math.max(10, Math.min(window.innerWidth - menuWidth - 10, rect.right - menuWidth));
+  const below = rect.bottom + 6;
+  const top = below + menuHeight > window.innerHeight - 10 ? Math.max(10, rect.top - menuHeight - 6) : below;
+  addMenu.style.left = `${left}px`;
+  addMenu.style.top = `${top}px`;
+  addMenu.querySelector('button')?.focus({ preventScroll: true });
+}
+
+function closeAddMenu() {
+  addMenu.hidden = true;
+  addMenuTrackId = null;
 }
 
 trackList.addEventListener('click', event => {
   const loadControl = event.target.closest('[data-play-id]');
   const favoriteControl = event.target.closest('[data-favorite-id]');
+  const addControl = event.target.closest('[data-add-id]');
+  const removeControl = event.target.closest('[data-remove-id]');
   if (loadControl) playTrack(Number(loadControl.dataset.playId));
   if (favoriteControl) toggleFavorite(favoriteControl.dataset.favoriteId);
+  if (addControl) {
+    event.stopPropagation();
+    openAddMenu(addControl, addControl.dataset.addId);
+  }
+  if (removeControl) removeFromActivePlaylist(removeControl.dataset.removeId);
+});
+
+addMenu.addEventListener('click', event => {
+  const toggle = event.target.closest('[data-toggle-playlist]');
+  const create = event.target.closest('[data-new-playlist-for]');
+  if (toggle) {
+    const trackId = addMenuTrackId;
+    closeAddMenu();
+    toggleTrackInPlaylist(toggle.dataset.togglePlaylist, trackId);
+  }
+  if (create) {
+    const trackId = Number(create.dataset.newPlaylistFor);
+    openPlaylistDialog({ addTrackId: trackId });
+  }
+});
+
+collectionActions.addEventListener('click', event => {
+  const control = event.target.closest('[data-panel-action]');
+  if (!control) return;
+  const action = control.dataset.panelAction;
+  const list = activePlaylist();
+  if (action === 'play') startSelection();
+  if (action === 'shuffle') startSelection({ forceShuffle: true });
+  if (action === 'edit' && list) openPlaylistDialog({ editId: list.id });
+  if (action === 'delete' && list) deletePlaylist(list.id);
 });
 
 document.addEventListener('click', event => {
+  if (!addMenu.hidden && !event.target.closest('#add-menu') && !event.target.closest('[data-add-id]')) closeAddMenu();
+
   const mixControl = event.target.closest('[data-mix]');
   const filterControl = event.target.closest('[data-filter]');
   const loadAllControl = event.target.closest('[data-play-all]');
+  const shuffleAllControl = event.target.closest('[data-shuffle-all]');
+  const newPlaylistControl = event.target.closest('[data-new-playlist]');
 
   if (mixControl) {
-    const mixName = mixControl.dataset.mix;
-    setFilter(mixName === 'favorites' ? 'favorites' : (['hiphop', 'rock', 'pop', 'latin', 'reggaeton'].includes(mixName) ? mixName : 'all'));
-    document.getElementById('canciones').scrollIntoView({ behavior: 'smooth' });
-    loadFirstVisible();
+    const key = mixControl.dataset.mix;
+    const valid = key === 'favorites' || GENRE_KEYS.includes(key) || (key.startsWith('pl:') && getPlaylist(key.slice(3)));
+    if (valid) {
+      setFilter(key);
+      document.getElementById('canciones').scrollIntoView({ behavior: 'smooth' });
+      // Las colecciones del menú lateral solo se abren; las tarjetas de género también empiezan a sonar.
+      if (mixControl.classList.contains('mix-card')) startSelection();
+    }
   }
   if (filterControl) setFilter(filterControl.dataset.filter);
-  if (loadAllControl) loadFirstVisible();
+  if (loadAllControl) {
+    if (loadAllControl.dataset.scope === 'library') setFilter('all');
+    startSelection();
+  }
+  if (shuffleAllControl) {
+    if (shuffleAllControl.dataset.scope === 'library') setFilter('all');
+    startSelection({ forceShuffle: true });
+  }
+  if (newPlaylistControl) openPlaylistDialog();
+});
+
+document.getElementById('new-playlist-btn').addEventListener('click', () => openPlaylistDialog());
+playlistForm.addEventListener('submit', submitPlaylistForm);
+document.getElementById('dialog-cancel').addEventListener('click', closePlaylistDialog);
+playlistDialog.addEventListener('click', event => { if (event.target === playlistDialog) closePlaylistDialog(); });
+window.addEventListener('scroll', event => { if (!event.target.closest?.('#add-menu')) closeAddMenu(); }, true);
+window.addEventListener('resize', closeAddMenu);
+if (shuffleButton) shuffleButton.addEventListener('click', () => {
+  setShuffle(!shuffleOn);
+  showToast(shuffleOn ? 'Modo aleatorio activado.' : 'Modo aleatorio desactivado.');
 });
 
 searchInput.addEventListener('input', () => {
   searchQuery = searchInput.value;
+  shufflePlayed = new Set();
   renderTrackList();
 });
 
@@ -597,6 +1258,7 @@ document.getElementById('search-form').addEventListener('submit', event => {
 });
 
 document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeAddMenu();
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
     event.preventDefault();
     searchInput.focus();
@@ -621,10 +1283,17 @@ playPauseButton.addEventListener('click', async () => {
 });
 previousButton.addEventListener('click', () => moveWithinSelection(-1));
 nextButton.addEventListener('click', () => moveWithinSelection(1));
+seekBar.addEventListener('input', () => {
+  seekDragging = true;
+  elapsedLabel.textContent = formatTime(Number(seekBar.value));
+});
 seekBar.addEventListener('change', async () => {
+  seekDragging = false;
   if (!spotifyPlayer) return;
-  try { await spotifyPlayer.seek(Number(seekBar.value)); }
-  catch (error) { setStatus(`No se pudo mover la canción: ${error.message}`); }
+  try {
+    await spotifyPlayer.seek(Number(seekBar.value));
+    if (playbackSnapshot) { playbackSnapshot.position = Number(seekBar.value); playbackSnapshot.time = Date.now(); }
+  } catch (error) { setStatus(`No se pudo mover la canción: ${error.message}`); }
 });
 volumeBar.addEventListener('input', async () => {
   if (!spotifyPlayer) return;
@@ -670,7 +1339,8 @@ async function initializeSpotify() {
   }
 }
 
-renderTrackList();
+setShuffle(shuffleOn);
+refreshViews();
 updatePlayerMetadata(getTrackById(1));
 setPlaybackControlsEnabled(false);
 initializeSpotify();

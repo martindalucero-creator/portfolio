@@ -24,34 +24,20 @@
             </nav>
 
             <div class="sidebar-heading">
-                <span>Tu espacio</span>
+                <span>Tus playlists</span>
+                <button class="sidebar-add" type="button" id="new-playlist-btn" aria-label="Crear una playlist nueva" title="Crear playlist">＋</button>
+            </div>
+            <div class="sidebar-lists" id="user-lists" aria-label="Tus playlists"></div>
+
+            <div class="sidebar-heading">
+                <span>Colecciones</span>
                 <span class="heading-sparkle">✳</span>
             </div>
-
-            <button class="sidebar-playlist" type="button" data-mix="favorites">
-                <span class="sidebar-cover cover-pink">♥</span>
-                <span><strong>Tus favoritos</strong><small>Tu colección personal</small></span>
-            </button>
-            <button class="sidebar-playlist" type="button" data-mix="hiphop">
-                <span class="sidebar-cover cover-pink">E</span>
-                <span><strong>Rap / Hip-hop</strong><small>Eminem · 50 Cent</small></span>
-            </button>
-            <button class="sidebar-playlist" type="button" data-mix="rock">
-                <span class="sidebar-cover cover-teal">♫</span>
-                <span><strong>Rock alternativo</strong><small>Linkin Park · clásicos</small></span>
-            </button>
-            <button class="sidebar-playlist" type="button" data-mix="latin">
-                <span class="sidebar-cover cover-pink">AR</span>
-                <span><strong>En español</strong><small>Duki · Bizarrap · Milo J</small></span>
-            </button>
-            <button class="sidebar-playlist" type="button" data-mix="reggaeton">
-                <span class="sidebar-cover cover-sage">♫</span>
-                <span><strong>Reggaetón</strong><small>Bad Bunny · Feid · Karol G</small></span>
-            </button>
+            <div class="sidebar-lists" id="sidebar-lists" aria-label="Colecciones por género"></div>
 
             <div class="sidebar-note">
                 <span class="note-dot"></span>
-                <p>Tu música, tus reglas.<br><strong>Hecho para personalizar.</strong></p>
+                <p><strong>Armá tus listas.</strong><br>Se guardan en este navegador.</p>
             </div>
             <div class="sidebar-footer">SPUTIFY STUDIO <span>•</span> DEMO PERSONAL</div>
         </aside>
@@ -80,10 +66,11 @@
                     <div class="hero-copy">
                         <p class="eyebrow"><span class="eyebrow-line"></span> TU UNIVERSO SONORO</p>
                         <h1 id="hero-title">Dale color<br>a lo que <em>sentís.</em></h1>
-                        <p class="hero-description">Una playlist para cada versión de vos. Explorá, reproducí y armá tu propio rincón musical.</p>
+                        <p class="hero-description">Escuchá por género, guardá tus favoritos y creá tus propias playlists. Activá el modo aleatorio y dejá que la música decida.</p>
                         <div class="hero-actions">
-                            <button class="button button-primary" type="button" data-play-all><span>▶</span> Reproducir música</button>
-                            <a class="button button-secondary" href="#explorar">Explorar colecciones <span>↗</span></a>
+                            <button class="button button-primary" type="button" data-play-all data-scope="library"><span>▶</span> Reproducir</button>
+                            <button class="button button-secondary" type="button" data-shuffle-all data-scope="library"><span>⤮</span> Aleatorio</button>
+                            <a class="button button-secondary" href="#explorar">Colecciones <span>↗</span></a>
                         </div>
                     </div>
                     <div class="hero-art" aria-hidden="true">
@@ -95,38 +82,38 @@
                         <div class="hero-art-label">SIDE A <span>•</span> PLAY LOUD</div>
                         <div class="hero-art-caption">sound<br>in color<span>.</span></div>
                     </div>
-                    <div class="hero-index">01 <span>/</span> 04</div>
+                    
                 </section>
 
                 <section class="section-block" id="explorar">
                     <div class="section-heading">
                         <div>
-                            <p class="eyebrow">ENCONTRÁ TU CLIMA</p>
-                            <h2>Elegí una vibra<span>.</span></h2>
+                            <p class="eyebrow">COLECCIONES</p>
+                            <h2>Elegí un género<span>.</span></h2>
                         </div>
-                        <p class="section-note">Tocá una tarjeta para escuchar</p>
+                        <p class="section-note">Tocá una tarjeta para empezar a escuchar</p>
                     </div>
 
                     <div class="mix-grid" id="mix-grid">
                         <button class="mix-card mix-card-pink" type="button" data-mix="pop">
                             <span class="mix-label">01 / POP</span><span class="mix-decoration mix-decoration-star">✳</span>
-                            <span class="mix-title">Rosa<br>eléctrico</span><span class="mix-play">▶</span>
+                            <span class="mix-title">Rosa<br>eléctrico</span><span class="mix-desc">Hits para cantar</span><span class="mix-play">▶</span>
                         </button>
                         <button class="mix-card mix-card-mint" type="button" data-mix="hiphop">
                             <span class="mix-label">02 / RAP & HIP-HOP</span><span class="mix-decoration mix-decoration-cloud">E</span>
-                            <span class="mix-title">Subí el<br>volumen</span><span class="mix-play">▶</span>
+                            <span class="mix-title">Subí el<br>volumen</span><span class="mix-desc">Rimas y bases pesadas</span><span class="mix-play">▶</span>
                         </button>
                         <button class="mix-card mix-card-teal" type="button" data-mix="rock">
                             <span class="mix-label">03 / ROCK</span><span class="mix-decoration mix-decoration-wave">〰</span>
-                            <span class="mix-title">Modo<br>guitarra</span><span class="mix-play">▶</span>
+                            <span class="mix-title">Modo<br>guitarra</span><span class="mix-desc">Del alternativo al nacional</span><span class="mix-play">▶</span>
                         </button>
                         <button class="mix-card mix-card-taupe" type="button" data-mix="latin">
                             <span class="mix-label">04 / EN ESPAÑOL</span><span class="mix-decoration mix-decoration-sun">AR</span>
-                            <span class="mix-title">Ritmo<br>local</span><span class="mix-play">▶</span>
+                            <span class="mix-title">Ritmo<br>local</span><span class="mix-desc">Trap y pop en español</span><span class="mix-play">▶</span>
                         </button>
                         <button class="mix-card mix-card-pink" type="button" data-mix="reggaeton">
                             <span class="mix-label">05 / REGGAETÓN</span><span class="mix-decoration mix-decoration-star">✳</span>
-                            <span class="mix-title">Perreo<br>sin pausa</span><span class="mix-play">▶</span>
+                            <span class="mix-title">Perreo<br>sin pausa</span><span class="mix-desc">Clásicos y nuevos</span><span class="mix-play">▶</span>
                         </button>
                     </div>
                 </section>
@@ -134,11 +121,11 @@
                 <section class="section-block tracks-section" id="canciones">
                     <div class="section-heading tracks-heading">
                         <div>
-                            <p class="eyebrow">PONÉ PLAY</p>
-                            <h2>La selección de hoy<span>.</span></h2>
-                            <p class="section-subtitle">Ahora cada canción se carga en el reproductor oficial de Spotify de abajo. Elegí un tema y presioná Play dentro del reproductor para escucharlo.</p>
+                            <p class="eyebrow">BIBLIOTECA</p>
+                            <h2>Todas las canciones<span>.</span></h2>
+                            <p class="section-subtitle">Tocá ▶ en un tema para escucharlo, ♥ para guardarlo en favoritos y ＋ para sumarlo a una playlist. El audio completo suena con Spotify Premium conectado.</p>
                         </div>
-                        <button class="text-button" type="button" data-play-all>♫ Cargar primera canción</button>
+                        
                     </div>
 
                     <div class="filter-row" role="group" aria-label="Filtrar canciones">
@@ -151,31 +138,40 @@
                         <button class="filter-chip" type="button" data-filter="favorites">♥ Favoritos</button>
                     </div>
 
+                    <div class="collection-panel" id="collection-panel" aria-live="polite">
+                        <div class="collection-info">
+                            <h3 id="collection-title">Toda la biblioteca</h3>
+                            <p id="collection-description"></p>
+                            <small id="collection-meta"></small>
+                        </div>
+                        <div class="collection-actions" id="collection-actions"></div>
+                    </div>
+
                     <div class="track-table-wrap">
                         <table class="track-table">
                             <thead>
-                                <tr><th class="col-number">#</th><th>TÍTULO</th><th class="col-album">COLECCIÓN</th><th class="col-heart" aria-label="Favoritos">♡</th></tr>
+                                <tr><th class="col-number">#</th><th>TÍTULO</th><th class="col-album">ÁLBUM</th><th class="col-heart" aria-label="Agregar a una playlist">＋</th><th class="col-heart" aria-label="Favoritos">♡</th></tr>
                             </thead>
                             <tbody id="track-list">
-                                <tr><td colspan="4" class="loading-row">Cargando canciones...</td></tr>
+                                <tr><td colspan="5" class="loading-row">Cargando canciones...</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <p class="empty-state" id="empty-state" hidden>No encontramos canciones con ese filtro. Probá otra búsqueda.</p>
+                    <p class="empty-state" id="empty-state" hidden><span id="empty-text">No encontramos canciones con ese filtro. Probá otra búsqueda.</span></p>
                 </section>
 
                 <section class="section-block personal-section">
                     <div class="personal-banner">
                         <div class="personal-icon">♫</div>
-                        <div><p class="eyebrow">TU ESPACIO, TUS REGLAS</p><h2>Las mejores playlists<br>son las que <em>armás vos.</em></h2></div>
-                        <a href="#canciones" class="banner-link">Ver canciones <span>↗</span></a>
+                        <div><p class="eyebrow">TUS LISTAS</p><h2>Las mejores playlists<br>son las que <em>armás vos.</em></h2></div>
+                        <button type="button" class="banner-link" data-new-playlist>Crear playlist <span>＋</span></button>
                         <div class="banner-orbit orbit-a"></div><div class="banner-orbit orbit-b"></div>
                     </div>
                 </section>
 
                 <footer class="page-footer">
-                    <span>SPUTIFY<span class="footer-dot">.</span> MINI MUSIC PLAYER</span>
-                    <span>PALLETTE STUDY — <b>CCC2C2 · BBD1C4 · D928A0 · 42BAA6 · D6FEEC</b></span>
+                    <span>SPUTIFY<span class="footer-dot">.</span> MINI REPRODUCTOR MUSICAL</span>
+                    <span>PALETA — <b>CCC2C2 · BBD1C4 · D928A0 · 42BAA6 · D6FEEC</b></span>
                 </footer>
             </div>
         </main>
@@ -194,6 +190,7 @@
         </div>
         <div class="playback-area">
             <div class="playback-controls">
+                <button id="shuffle-toggle" class="player-control player-shuffle" type="button" aria-label="Modo aleatorio" aria-pressed="false" title="Modo aleatorio">⤮</button>
                 <button id="previous-track" class="player-control" type="button" aria-label="Canción anterior" disabled>‹</button>
                 <button id="play-pause" class="player-control player-main-control" type="button" aria-label="Reproducir" disabled>▶</button>
                 <button id="next-track" class="player-control" type="button" aria-label="Siguiente canción" disabled>›</button>
@@ -209,5 +206,34 @@
             <input id="volume-bar" type="range" min="0" max="100" value="72" aria-label="Volumen" disabled>
         </div>
     </footer>
-    </body>
+    
+    <!-- Crear / editar playlist -->
+    <dialog class="playlist-dialog" id="playlist-dialog" aria-labelledby="dialog-title">
+        <form method="dialog" id="playlist-form" novalidate>
+            <h2 id="dialog-title">Nueva playlist</h2>
+            <label class="field">
+                <span>Nombre</span>
+                <input id="playlist-name" name="name" type="text" maxlength="40" placeholder="Ej: Para viajar, Gym, Previa…" autocomplete="off" required>
+            </label>
+            <label class="field">
+                <span>Descripción <em>(opcional)</em></span>
+                <textarea id="playlist-description" name="description" maxlength="120" rows="2" placeholder="¿Para qué momento es esta lista?"></textarea>
+            </label>
+            <fieldset class="field color-field">
+                <legend>Color</legend>
+                <div class="color-options" id="color-options"></div>
+            </fieldset>
+            <p class="form-error" id="playlist-error" role="alert" hidden></p>
+            <div class="dialog-actions">
+                <button type="button" class="button button-secondary" id="dialog-cancel">Cancelar</button>
+                <button type="submit" class="button button-primary" id="dialog-save">Crear playlist</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Menú para agregar un tema a una playlist -->
+    <div class="add-menu" id="add-menu" role="menu" aria-label="Agregar a una playlist" hidden></div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
 </html>

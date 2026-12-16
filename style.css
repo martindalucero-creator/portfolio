@@ -81,3 +81,100 @@
     min-height: 52px;
   }
 }
+
+
+/* =========================================================
+   TEMA AZUL — el azul pasa a ser el color principal.
+   El rojo queda como acento y el verde como detalle puntual.
+========================================================= */
+:root{
+  --bg:#070d19;--panel:#0d1626;--panel2:#111d31;
+  --white:#f2f6ff;--muted:#a3b1c7;--line:#223452;
+  --blue:#4f9bff;--blue-soft:#8dc0ff;--blue-deep:#0f2a52;
+}
+body{
+  background:
+    radial-gradient(ellipse 60% 40% at 85% 0%,rgba(55,125,235,.20),transparent 70%),
+    radial-gradient(ellipse 50% 35% at 0% 45%,rgba(40,100,200,.12),transparent 70%),
+    radial-gradient(ellipse 60% 40% at 100% 85%,rgba(55,125,235,.14),transparent 70%),
+    var(--bg);
+  background-attachment:fixed;
+}
+.topbar{background:rgba(7,13,25,.88);border-bottom-color:#2a4268}
+.topbar:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--blue),transparent);opacity:.7}
+.brand-mark{background:var(--blue);color:#05101f;box-shadow:0 0 22px rgba(79,155,255,.45)}
+.nav a:hover,.footer a:hover{color:var(--blue-soft)}
+.nav .nav-contact{color:var(--blue-soft)}
+.status-dot{background:var(--green)}
+.menu-toggle span{background:var(--blue)!important}
+
+/* Portada */
+.hero:before{content:'';position:absolute;width:520px;height:520px;right:-140px;top:-60px;border-radius:50%;background:radial-gradient(circle,rgba(79,155,255,.22),transparent 68%);pointer-events:none;z-index:-1}
+.outline-word{-webkit-text-stroke:1.5px var(--blue-soft)}
+.button-primary{background:var(--blue);color:#05101f;box-shadow:0 10px 30px rgba(79,155,255,.28)}
+.text-link span{color:var(--blue-soft)}
+.hero-index span:first-child{color:var(--blue)}
+.hero-art{background:radial-gradient(ellipse at 52% 48%,#1b3c72 0%,#0d1a30 48%,#08101e 76%);border-color:#2f5b95;box-shadow:0 0 60px rgba(55,125,235,.18),inset 0 0 60px rgba(55,125,235,.08)}
+.art-grid{background-image:linear-gradient(#4f9bff22 1px,transparent 1px),linear-gradient(90deg,#4f9bff22 1px,transparent 1px)}
+.orbit{border-color:#4f9bff77}
+.art-core{border-color:#8dc0ffaa;background:radial-gradient(circle,#1d4580,#0a1426 72%);box-shadow:0 0 70px #4f9bff44,inset 0 0 40px #4f9bff25}
+.core-caption,.art-label{color:var(--blue-soft)}
+.art-bottom{color:#7f9bc2}
+
+/* Cinta */
+.ticker{background:linear-gradient(90deg,#1f5fd0,var(--blue) 50%,#1f5fd0)!important;color:#04101f}
+.ticker span{color:#04101f}
+
+/* Secciones */
+.section-about .eyebrow,.section-contact .eyebrow{color:var(--blue-soft)}
+.section-about .about h2 .green-text{color:var(--blue)}
+.section-about .heading-line{background:linear-gradient(90deg,var(--blue),#223452 70%)}
+.section-skills .eyebrow{color:var(--blue-soft)}
+.section-skills .heading-line{background:linear-gradient(90deg,var(--blue),#223452 70%)}
+.section-skills h2 .green-text{color:var(--blue)}
+.section-contact .heading-line{background:linear-gradient(90deg,var(--blue),#223452 85%)}
+.about-stats{border-top-color:#2a4268}
+.about-stats div{position:relative;padding-left:14px;border-left:2px solid var(--blue)}
+.about-stats strong span{color:var(--blue)}
+.section-heading .eyebrow:before{content:'';display:inline-block;width:8px;height:8px;margin-right:10px;background:var(--blue);transform:rotate(45deg)}
+
+/* Tarjetas de proyecto */
+.project-card{background:linear-gradient(135deg,#0d1626,#0a1220);border-color:#27406a}
+.project-card:nth-child(odd){border-left:3px solid var(--blue)}
+.project-card:nth-child(even){border-left:3px solid var(--blue-soft)}
+.project-card:hover{border-color:#4f78b3;box-shadow:0 18px 50px rgba(30,90,200,.22)}
+.project-card .project-number,.project-card:nth-child(odd) .project-number{color:var(--blue-soft)}
+.project-info .project-cta,
+.project-card:nth-child(odd) .project-info .project-cta,
+.project-card:nth-child(even) .project-info .project-cta{background:var(--blue)!important;color:#04101f!important;border:2px solid rgba(255,255,255,.55)}
+.project-info .project-cta span{color:#04101f!important}
+.tags span{border-color:#34578a;color:#b5cdf0}
+.visual-music{background:linear-gradient(135deg,#0d2a5c,#0a1630 70%)!important}
+.visual-letter{background:linear-gradient(125deg,#0f2a52,#0a1426 75%)}
+.visual-portfolio{background:linear-gradient(115deg,#0f2a52,#0a1830 60%,#0b1322)}
+.port-mini-line{background:linear-gradient(90deg,var(--blue),var(--blue-soft),var(--red))}
+
+/* Habilidades */
+.skill-row{border-color:#223452}
+.skill-row>span{color:var(--blue)}
+.skill-row>b{color:var(--blue-soft);border-color:#34578a}
+
+/* Contacto */
+.contact-panel{background:linear-gradient(115deg,#10244a,#0c1830 60%,#0b1322);border-color:#2f5b95;box-shadow:inset 0 0 70px rgba(79,155,255,.07)}
+.contact-panel:before{content:'';position:absolute;width:420px;height:420px;border:1px solid #4f9bff44;border-radius:50%;left:-140px;bottom:-200px;box-shadow:0 0 0 40px #4f9bff0b,0 0 0 90px #4f9bff07;pointer-events:none}
+.contact-email{background:var(--blue)!important;color:#05101f!important}
+.button-whatsapp{background:#b8f34a;color:#11160d}
+.contact-decoration{color:#4f9bff14}
+.contact-details a:hover{color:var(--blue-soft)}
+.footer{border-top-color:#223452}
+.footer .brand-year{color:#7f9bc2}
+
+@media(max-width:560px){.nav{background:#0a1220!important}.hero:before{width:320px;height:320px;right:-120px}}
+
+/* Ajustes finales del tema azul */
+.about h2 .green-text{color:var(--blue)}
+.projects-intro h2 .muted{color:#5d7cab}
+.port-mini-main small{color:var(--blue-soft)}
+.port-mini-orbit{border-color:#4f9bff66}
+.music-top span,.music-copy small{color:var(--blue-soft)}
+main{overflow-x:clip}

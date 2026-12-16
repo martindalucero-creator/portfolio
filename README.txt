@@ -7,10 +7,10 @@ CÓMO ABRIRLO
 3. Para editarlo, abrí la carpeta en Visual Studio Code.
 
 PROYECTOS INCLUIDOS
-- sputify/sputify.html: recreación de una plataforma musical.
-- pinterest/index.html: PINTARREST, mini Pinterest dedicado al fútbol.
+- sputify/sputify.html: plataforma musical con playlists propias, modo aleatorio y reproducción con Spotify Premium.
+- pinterest/index.html: PINTARREST, mini Pinterest de fútbol.
 - carta-presentacion.html: carta independiente de presentación.
-- xXMARTIN777Xx/index.html: tarjeta visual Icon Series — Lionel Messi.
+- xXMARTIN777Xx/index.html: carta coleccionable Icon Series — Lionel Messi, hecha solo con CSS.
 
 CONTACTO
 - Email: martindalucero@gmail.com
@@ -28,7 +28,12 @@ NOTAS
 El portfolio y los proyectos utilizan Google Fonts en algunas páginas; con conexión a internet se cargarán las tipografías elegidas y, sin conexión, se usarán fuentes alternativas.
 
 
-SPUTIFY — REPRODUCCIÓN COMPLETA CON SPOTIFY PREMIUM
+SPUTIFY — PLAYLISTS, ALEATORIO Y REPRODUCCIÓN CON SPOTIFY PREMIUM
+- Playlists propias: se crean con el botón ＋ de la barra lateral o desde "Nueva playlist". Se agregan temas con el botón ＋ de cada canción.
+- Las playlists y el modo aleatorio se guardan en este navegador (localStorage); no se suben a tu cuenta de Spotify.
+- Modo aleatorio: botón ⤮ del reproductor, o "Aleatorio" en la portada y en cada colección.
+- Funciona sin conexión a Spotify para armar listas; para escuchar el tema completo hace falta Premium.
+
 - Sputify se conecta a tu cuenta mediante Spotify Authorization Code + PKCE.
 - Usa el Web Playback SDK oficial: las canciones se transmiten desde Spotify y no se descargan ni se guardan en este proyecto.
 - El Client ID público de tu aplicación ya está configurado en sputify/sputify.js.

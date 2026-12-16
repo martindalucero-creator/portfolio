@@ -1327,3 +1327,130 @@ body {
         animation: none;
     }
 }
+
+/* =========================================
+   19. MEJORAS DE ORDEN Y LEGIBILIDAD
+   - Textos más grandes y menos repetidos
+   - Más azul y decoración alrededor del jugador
+========================================= */
+
+:root {
+    --blue-glow: #4fb3ff;
+    --blue-deep: #04204a;
+}
+
+.messi-card {
+    height: 620px;
+    background:
+        radial-gradient(circle at 50% 46%, rgba(79, 179, 255, 0.34), transparent 58%),
+        linear-gradient(160deg, #0d58b3 0%, #0a82da 34%, #0646a0 66%, #04204a 100%);
+    border-color: rgba(160, 215, 255, 0.4);
+    box-shadow:
+        0 35px 90px rgba(0, 0, 0, 0.5),
+        0 0 60px rgba(30, 130, 255, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+/* Marco interior: azul claro en lugar de dorado */
+.card__frame {
+    border-color: rgba(160, 220, 255, 0.5);
+    box-shadow: inset 0 0 22px rgba(79, 179, 255, 0.12);
+}
+
+/* Franjas diagonales, como la camiseta */
+.card__stripes {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    background: repeating-linear-gradient(
+        100deg,
+        transparent 0 46px,
+        rgba(255, 255, 255, 0.05) 46px 92px
+    );
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 30%, #000 70%, transparent 100%);
+}
+
+/* Encabezado */
+.series strong { font-size: 12px; letter-spacing: 2.4px; }
+.series small  { font-size: 9px; letter-spacing: 1.2px; color: rgba(225, 242, 255, 0.78); }
+.series__symbol { border-color: rgba(160, 220, 255, 0.8); color: #dff3ff; }
+.flag { width: 50px; height: 34px; }
+.flag b { font-size: 8px; }
+
+/* Nombre */
+.identity { top: 76px; }
+.identity__eyebrow { color: var(--blue-light); font-size: 10px; letter-spacing: 4px; margin-bottom: 10px; }
+.identity__first   { font-size: 19px; letter-spacing: 9px; }
+.identity__last    { font-size: clamp(46px, 13vw, 58px); }
+.identity__details { font-size: 10px; letter-spacing: 2px; margin-top: 14px; color: rgba(240, 248, 255, 0.9); }
+.identity__details i { background: var(--blue-light); }
+
+/* Ilustración: más espacio para respirar */
+.artwork { top: 222px; bottom: 78px; }
+.artwork__halo--outer { border-color: rgba(160, 220, 255, 0.5); box-shadow: 0 0 55px rgba(79, 179, 255, 0.3), inset 0 0 40px rgba(79, 179, 255, 0.18); }
+.artwork__halo--inner { border-color: rgba(190, 232, 255, 0.4); }
+.artwork__line { background: linear-gradient(to bottom, transparent, rgba(160, 220, 255, 0.5), transparent); }
+
+/* Rayos de luz detrás del jugador */
+.artwork__rays {
+    position: absolute;
+    z-index: 0;
+    left: 50%;
+    top: 43%;
+    width: 420px;
+    height: 420px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    pointer-events: none;
+    background: repeating-conic-gradient(
+        from 0deg,
+        rgba(160, 220, 255, 0.14) 0deg 6deg,
+        transparent 6deg 24deg
+    );
+    mask-image: radial-gradient(circle, #000 18%, transparent 68%);
+    animation: rays-turn 60s linear infinite;
+}
+
+/* Destellos */
+.artwork__spark {
+    position: absolute;
+    z-index: 1;
+    color: #d8f1ff;
+    text-shadow: 0 0 12px rgba(120, 205, 255, 0.9);
+    animation: spark 3.4s ease-in-out infinite;
+}
+.artwork__spark--a { left: 34px;  top: 38px;  font-size: 16px; }
+.artwork__spark--b { right: 36px; top: 110px; font-size: 11px; animation-delay: 1.2s; }
+.artwork__spark--c { left: 52px;  bottom: 90px; font-size: 10px; animation-delay: 2.1s; }
+
+.artwork__watermark { color: rgba(255, 255, 255, 0.07); }
+
+/* Pie */
+.card__footer {
+    bottom: 26px;
+    border-top-color: rgba(160, 220, 255, 0.4);
+    padding-top: 13px;
+}
+.champion__icon { border-color: rgba(160, 220, 255, 0.7); color: #dff3ff; }
+.champion strong { font-size: 11px; letter-spacing: 1px; }
+.champion span   { font-size: 9px; letter-spacing: 1.4px; margin-top: 5px; }
+.rating strong { color: #ffffff; font-size: 32px; text-shadow: 0 0 18px rgba(120, 205, 255, 0.7); }
+.rating span   { font-size: 8px; letter-spacing: 1.8px; color: var(--blue-light); }
+
+@keyframes rays-turn { to { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes spark {
+    0%, 100% { opacity: 0.35; transform: scale(0.85); }
+    50%      { opacity: 1;    transform: scale(1.15); }
+}
+
+@media (max-width: 380px) {
+    .messi-card { height: 600px; }
+    .identity__last { font-size: 46px; }
+    .artwork { top: 214px; bottom: 80px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .artwork__rays, .artwork__spark { animation: none; }
+}
